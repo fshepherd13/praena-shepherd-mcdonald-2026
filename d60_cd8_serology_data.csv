@@ -1,0 +1,1181 @@
+Unique_ID_FKS,experiment_id,date_cohousing,mouse_id,mouse_type,petstore_source,cage,university_source,person_source,d60_percent_CD44,CPIL,ECUN,EDIM,GDVII,LCMV,MAV1+2,MAV1,MAV2,MCMV,MHV,MNV,MPUL,MPV-1,MPV-2,MPV-5,MPV,MVM,NS-1,POLY,PVM,REO,SEND,ECTRO,CARB (F. rodentium),Anti_Ig,Published_in_CHM
+1,unknown,8/30/18,889-2,Petstore-Cohoused,Unknown,891,umn,Jess,42.6,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+2,unknown,8/30/18,891-1,B6-Cohoused,Unknown,891,umn,Jess,54.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Pos,Pos,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+3,unknown,8/30/18,891-2,B6-Cohoused,Unknown,891,umn,Jess,35.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+4,unknown,8/30/18,891-3,B6-Cohoused,Unknown,891,umn,Jess,74.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+5,unknown,8/30/18,891-4,B6-Cohoused,Unknown,891,umn,Jess,56.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Pos,Pos,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+6,unknown,8/30/18,891-5,B6-Cohoused,Unknown,891,umn,Jess,51.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Pos,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+7,unknown,8/30/18,891-6,B6-Cohoused,Unknown,891,umn,Jess,45.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+8,unknown,8/30/18,891-7,B6-Cohoused,Unknown,891,umn,Jess,57.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Pos,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+9,unknown,8/30/18,891-8,B6-Cohoused,Unknown,891,umn,Jess,60.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Pos,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+10,unknown,8/30/18,889-3,Petstore-Cohoused,Unknown,892,umn,Jess,52.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+11,unknown,8/30/18,892-2,B6-Cohoused,Unknown,892,umn,Jess,46.1,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+12,unknown,8/30/18,892-3,B6-Cohoused,Unknown,892,umn,Jess,60.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+13,unknown,8/30/18,892-4,B6-Cohoused,Unknown,892,umn,Jess,46.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+14,unknown,8/30/18,892-6,B6-Cohoused,Unknown,892,umn,Jess,54.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Pos,Pos,Neg,na,Neg,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+15,unknown,8/30/18,892-7,B6-Cohoused,Unknown,892,umn,Jess,59.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+16,unknown,10/10/18,919-7,Petstore-Cohoused,Unknown,935,umn,Jess,33.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+17,unknown,10/10/18,935-2,B6-Cohoused,Unknown,935,umn,Jess,25.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+18,unknown,10/10/18,935-8,B6-Cohoused,Unknown,935,umn,Jess,26.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+19,unknown,10/10/18,919-8,Petstore-Cohoused,Unknown,936,umn,Jess,28.5,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Pos,Pos,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+20,unknown,10/10/18,936-1,B6-Cohoused,Unknown,936,umn,Jess,46.1,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+21,unknown,10/10/18,936-2,B6-Cohoused,Unknown,936,umn,Jess,44.1,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+22,unknown,10/10/18,936-3,B6-Cohoused,Unknown,936,umn,Jess,34.2,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+23,unknown,10/10/18,936-4,B6-Cohoused,Unknown,936,umn,Jess,54.5,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+24,unknown,10/10/18,936-5,B6-Cohoused,Unknown,936,umn,Jess,46,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+25,unknown,10/10/18,936-6,B6-Cohoused,Unknown,936,umn,Jess,49.7,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+26,unknown,10/10/18,936-7,B6-Cohoused,Unknown,936,umn,Jess,43.9,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+27,unknown,11/2/18,944-3,Petstore-Cohoused,Unknown,948,umn,Jess,47.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Pos,Neg,Pos,na,na,na,Yes
+28,unknown,11/2/18,948-1,B6-Cohoused,Unknown,948,umn,Jess,75.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+29,unknown,11/2/18,948-2,B6-Cohoused,Unknown,948,umn,Jess,45.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+30,unknown,11/2/18,948-3,B6-Cohoused,Unknown,948,umn,Jess,56.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+31,unknown,11/2/18,944-5,Petstore-Cohoused,Unknown,950,umn,Jess,39.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Pos,Equiv,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+32,unknown,11/2/18,950-1,B6-Cohoused,Unknown,950,umn,Jess,60,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+33,unknown,11/2/18,950-2,B6-Cohoused,Unknown,950,umn,Jess,53.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+34,unknown,11/2/18,950-3,B6-Cohoused,Unknown,950,umn,Jess,68.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+35,unknown,11/2/18,950-4,B6-Cohoused,Unknown,950,umn,Jess,67,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+36,unknown,11/2/18,950-5,B6-Cohoused,Unknown,950,umn,Jess,72.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+37,unknown,11/2/18,950-6,B6-Cohoused,Unknown,950,umn,Jess,59.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+38,unknown,11/2/18,950-7,B6-Cohoused,Unknown,950,umn,Jess,62.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+39,unknown,11/2/18,950-8,B6-Cohoused,Unknown,950,umn,Jess,61.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Neg,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+40,unknown,11/28/18,974-5,Petstore-Cohoused,Unknown,979,umn,Jess,23.7,Neg,Neg,Pos,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Equiv,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+41,unknown,11/28/18,979-1,B6-Cohoused,Unknown,979,umn,Jess,34.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+42,unknown,11/28/18,979-2,B6-Cohoused,Unknown,979,umn,Jess,45.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+43,unknown,11/28/18,979-3,B6-Cohoused,Unknown,979,umn,Jess,42.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+44,unknown,11/28/18,979-4,B6-Cohoused,Unknown,979,umn,Jess,44.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+45,unknown,11/28/18,974-6,Petstore-Cohoused,Unknown,980,umn,Jess,68.7,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Equiv,Equiv,Equiv,Neg,na,Pos,Equiv,Neg,Neg,Neg,Pos,na,na,na,Yes
+46,unknown,11/28/18,980-1,B6-Cohoused,Unknown,980,umn,Jess,60,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+47,unknown,11/28/18,980-2,B6-Cohoused,Unknown,980,umn,Jess,40.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+48,unknown,11/28/18,980-3,B6-Cohoused,Unknown,980,umn,Jess,39,Neg,Equiv,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+49,unknown,11/28/18,980-4,B6-Cohoused,Unknown,980,umn,Jess,38.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+50,unknown,11/28/18,974-7,Petstore-Cohoused,Unknown,981,umn,Jess,53.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Equiv,Equiv,Equiv,Neg,na,Equiv,Equiv,Neg,Neg,Neg,Equiv,na,na,na,Yes
+51,unknown,11/28/18,981-1,B6-Cohoused,Unknown,981,umn,Jess,52.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+52,unknown,11/28/18,981-2,B6-Cohoused,Unknown,981,umn,Jess,47.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+53,unknown,11/28/18,981-3,B6-Cohoused,Unknown,981,umn,Jess,39.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+54,unknown,11/28/18,981-4,B6-Cohoused,Unknown,981,umn,Jess,54.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+55,unknown,11/28/18,974-8,Petstore-Cohoused,Unknown,982,umn,Jess,61.7,Neg,Pos,Neg,Pos,Pos,Neg,na,na,Neg,Neg,Pos,Neg,Pos,Pos,Pos,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+56,unknown,11/28/18,982-1,B6-Cohoused,Unknown,982,umn,Jess,38,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+57,unknown,11/28/18,982-2,B6-Cohoused,Unknown,982,umn,Jess,54.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+58,unknown,11/28/18,982-3,B6-Cohoused,Unknown,982,umn,Jess,69,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Pos,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+59,unknown,11/28/18,982-4,B6-Cohoused,Unknown,982,umn,Jess,78.3,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Pos,Pos,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+60,unknown,11/28/18,982-5,B6-Cohoused,Unknown,982,umn,Jess,85.5,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Pos,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+61,unknown,11/28/18,982-6,B6-Cohoused,Unknown,982,umn,Jess,30.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+62,unknown,11/28/18,982-7,B6-Cohoused,Unknown,982,umn,Jess,49.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+63,unknown,11/28/18,982-8,B6-Cohoused,Unknown,982,umn,Jess,90.3,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Pos,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+64,unknown,11/28/18,974-9,Petstore-Cohoused,Unknown,983,umn,Jess,56.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Pos,Pos,Neg,na,Pos,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+65,unknown,11/28/18,983-1,B6-Cohoused,Unknown,983,umn,Jess,45.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+66,unknown,11/28/18,983-3,B6-Cohoused,Unknown,983,umn,Jess,73.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+67,unknown,11/28/18,983-6,B6-Cohoused,Unknown,983,umn,Jess,53.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+68,unknown,11/28/18,983-7,B6-Cohoused,Unknown,983,umn,Jess,46.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+69,unknown,11/28/18,983-8,B6-Cohoused,Unknown,983,umn,Jess,69.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Pos,Pos,Pos,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+70,unknown,11/28/18,974-10,Petstore-Cohoused,Unknown,984,umn,Jess,53.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Pos,Neg,na,Pos,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+71,unknown,11/28/18,984-1,B6-Cohoused,Unknown,984,umn,Jess,56,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+72,unknown,11/28/18,984-2,B6-Cohoused,Unknown,984,umn,Jess,55.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Pos,Pos,Pos,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+73,unknown,11/28/18,984-3,B6-Cohoused,Unknown,984,umn,Jess,50.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+74,unknown,11/28/18,984-4,B6-Cohoused,Unknown,984,umn,Jess,56.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+75,unknown,11/28/18,984-5,B6-Cohoused,Unknown,984,umn,Jess,53,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+76,unknown,11/28/18,984-6,B6-Cohoused,Unknown,984,umn,Jess,62.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+77,unknown,11/28/18,984-7,B6-Cohoused,Unknown,984,umn,Jess,70.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+78,unknown,11/28/18,984-8,B6-Cohoused,Unknown,984,umn,Jess,55.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+79,unknown,11/28/18,974-11,Petstore-Cohoused,Unknown,985,umn,Jess,59,Pos,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Pos,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+80,unknown,11/28/18,985-1,B6-Cohoused,Unknown,985,umn,Jess,63.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+81,unknown,11/28/18,985-2,B6-Cohoused,Unknown,985,umn,Jess,57.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+82,unknown,11/28/18,985-3,B6-Cohoused,Unknown,985,umn,Jess,54.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+83,unknown,11/28/18,985-4,B6-Cohoused,Unknown,985,umn,Jess,51.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+84,unknown,11/28/18,985-5,B6-Cohoused,Unknown,985,umn,Jess,52.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+85,unknown,11/28/18,985-6,B6-Cohoused,Unknown,985,umn,Jess,51.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+86,unknown,11/28/18,985-7,B6-Cohoused,Unknown,985,umn,Jess,67.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+87,unknown,12/20/18,1001-11,Petstore-Cohoused,Unknown,1010,umn,Jess,71.4,Neg,Pos,Pos,Neg,Pos,Neg,na,na,Neg,Equiv,Pos,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+88,unknown,12/20/18,1010-1,B6-Cohoused,Unknown,1010,umn,Jess,44.4,Neg,Neg,Neg,Neg,Pos,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+89,unknown,12/20/18,1010-2,B6-Cohoused,Unknown,1010,umn,Jess,38.8,Neg,Neg,Neg,Neg,Pos,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+90,unknown,12/20/18,1010-3,B6-Cohoused,Unknown,1010,umn,Jess,48.6,Neg,Neg,Neg,Neg,Pos,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+91,unknown,12/20/18,1010-4,B6-Cohoused,Unknown,1010,umn,Jess,37,Neg,Equiv,Neg,Neg,Pos,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+92,unknown,12/20/18,1010-5,B6-Cohoused,Unknown,1010,umn,Jess,56.3,Neg,Neg,Neg,Neg,Pos,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+93,unknown,12/20/18,1010-6,B6-Cohoused,Unknown,1010,umn,Jess,50.2,Neg,Neg,Neg,Neg,Pos,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+94,unknown,12/20/18,1010-7,B6-Cohoused,Unknown,1010,umn,Jess,45.2,Neg,Neg,Neg,Neg,Pos,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+95,unknown,12/20/18,1010-8,B6-Cohoused,Unknown,1010,umn,Jess,51.8,Neg,Neg,Neg,Neg,Pos,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+96,unknown,12/20/18,1001-13,Petstore-Cohoused,Unknown,1012,umn,Jess,74,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Neg,Pos,Equiv,Equiv,Neg,na,Pos,Equiv,Neg,Neg,Neg,Pos,na,na,na,Yes
+97,unknown,12/20/18,1012-1,B6-Cohoused,Unknown,1012,umn,Jess,56.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+98,unknown,12/20/18,1012-2,B6-Cohoused,Unknown,1012,umn,Jess,54.6,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+99,unknown,12/20/18,1012-3,B6-Cohoused,Unknown,1012,umn,Jess,47.8,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+100,unknown,1/18/19,1016-5,Petstore-Cohoused,Unknown,1019,umn,Jess,29.7,Neg,Neg,Pos,Pos,Neg,Pos,na,na,Neg,Equiv,Pos,Pos,Equiv,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Pos,na,na,na,Yes
+101,unknown,1/18/19,1019-1,B6-Cohoused,Unknown,1019,umn,Jess,43.2,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+102,unknown,1/18/19,1019-2,B6-Cohoused,Unknown,1019,umn,Jess,41.9,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+103,unknown,1/18/19,1019-3,B6-Cohoused,Unknown,1019,umn,Jess,43.5,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+104,unknown,1/18/19,1019-4,B6-Cohoused,Unknown,1019,umn,Jess,43.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+105,unknown,1/18/19,1019-5,B6-Cohoused,Unknown,1019,umn,Jess,37.2,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+106,unknown,1/18/19,1019-6,B6-Cohoused,Unknown,1019,umn,Jess,39.2,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+107,unknown,1/18/19,1019-7,B6-Cohoused,Unknown,1019,umn,Jess,46.8,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+108,unknown,1/18/19,1019-8,B6-Cohoused,Unknown,1019,umn,Jess,42.5,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+109,unknown,1/18/19,1016-6,Petstore-Cohoused,Unknown,1020,umn,Jess,,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+110,unknown,1/18/19,1020-1,B6-Cohoused,Unknown,1020,umn,Jess,57.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+111,unknown,1/18/19,1020-2,B6-Cohoused,Unknown,1020,umn,Jess,56.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+112,unknown,1/18/19,1020-3,B6-Cohoused,Unknown,1020,umn,Jess,56.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+113,unknown,1/18/19,1020-4,B6-Cohoused,Unknown,1020,umn,Jess,53.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+114,unknown,1/18/19,1020-5,B6-Cohoused,Unknown,1020,umn,Jess,65.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+115,unknown,1/18/19,1020-6,B6-Cohoused,Unknown,1020,umn,Jess,62.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+116,unknown,1/18/19,1020-7,B6-Cohoused,Unknown,1020,umn,Jess,63.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+117,unknown,1/18/19,1020-8,B6-Cohoused,Unknown,1020,umn,Jess,53.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+118,unknown,1/18/19,1016-7,Petstore-Cohoused,Unknown,1021,umn,Jess,33.5,Pos,Neg,Pos,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+119,unknown,1/18/19,1021-1,B6-Cohoused,Unknown,1021,umn,Jess,56.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+120,unknown,1/18/19,1021-2,B6-Cohoused,Unknown,1021,umn,Jess,47.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+121,unknown,1/18/19,1021-3,B6-Cohoused,Unknown,1021,umn,Jess,59,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+122,unknown,1/18/19,1021-4,B6-Cohoused,Unknown,1021,umn,Jess,55.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+123,unknown,1/18/19,1021-5,B6-Cohoused,Unknown,1021,umn,Jess,47.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+124,unknown,1/18/19,1021-6,B6-Cohoused,Unknown,1021,umn,Jess,54.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+125,unknown,1/18/19,1021-7,B6-Cohoused,Unknown,1021,umn,Jess,55.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+126,unknown,1/18/19,1021-8,B6-Cohoused,Unknown,1021,umn,Jess,50.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+127,unknown,1/18/19,1016-11,Petstore-Cohoused,Unknown,1026,umn,Jess,69.2,Neg,Neg,Pos,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+128,unknown,1/18/19,1026-1,B6-Cohoused,Unknown,1026,umn,Jess,47.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+129,unknown,1/18/19,1026-2,B6-Cohoused,Unknown,1026,umn,Jess,65.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+130,unknown,1/18/19,1026-3,B6-Cohoused,Unknown,1026,umn,Jess,59.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+131,unknown,1/18/19,1026-4,B6-Cohoused,Unknown,1026,umn,Jess,55.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+132,unknown,1/18/19,1026-5,B6-Cohoused,Unknown,1026,umn,Jess,52.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+133,unknown,1/18/19,1026-6,B6-Cohoused,Unknown,1026,umn,Jess,56.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+134,unknown,1/18/19,1026-7,B6-Cohoused,Unknown,1026,umn,Jess,54.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+135,unknown,1/18/19,1026-8,B6-Cohoused,Unknown,1026,umn,Jess,56.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+136,unknown,1/18/19,1016-12,Petstore-Cohoused,Unknown,1027,umn,Jess,59.9,Pos,Neg,Pos,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Equiv,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+137,unknown,1/18/19,1027-1,B6-Cohoused,Unknown,1027,umn,Jess,54,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+138,unknown,1/18/19,1027-3,B6-Cohoused,Unknown,1027,umn,Jess,55.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+139,unknown,1/18/19,1027-4,B6-Cohoused,Unknown,1027,umn,Jess,55,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+140,unknown,1/18/19,1027-5,B6-Cohoused,Unknown,1027,umn,Jess,45.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+141,unknown,1/18/19,1027-6,B6-Cohoused,Unknown,1027,umn,Jess,49.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+142,unknown,1/18/19,1027-7,B6-Cohoused,Unknown,1027,umn,Jess,53.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+143,unknown,1/18/19,1027-8,B6-Cohoused,Unknown,1027,umn,Jess,60.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+144,unknown,2/7/19,1034-5,Petstore-Cohoused,Unknown,1049,umn,Jess,28.2,Pos,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Equiv,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+145,unknown,2/7/19,1049-1,B6-Cohoused,Unknown,1049,umn,Jess,34.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+146,unknown,2/7/19,1049-2,B6-Cohoused,Unknown,1049,umn,Jess,40.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+147,unknown,2/7/19,1049-3,B6-Cohoused,Unknown,1049,umn,Jess,44,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+148,unknown,2/7/19,1049-4,B6-Cohoused,Unknown,1049,umn,Jess,32.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+149,unknown,2/7/19,1049-5,B6-Cohoused,Unknown,1049,umn,Jess,35.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+150,unknown,2/7/19,1049-6,B6-Cohoused,Unknown,1049,umn,Jess,47.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+151,unknown,2/7/19,1049-7,B6-Cohoused,Unknown,1049,umn,Jess,46.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+152,unknown,2/7/19,1049-8,B6-Cohoused,Unknown,1049,umn,Jess,47.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+153,unknown,2/7/19,1034-6,Petstore-Cohoused,Unknown,1050,umn,Jess,32.9,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+154,unknown,2/7/19,1050-1,B6-Cohoused,Unknown,1050,umn,Jess,27.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Equiv,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+155,unknown,2/7/19,1050-2,B6-Cohoused,Unknown,1050,umn,Jess,47.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+156,unknown,2/7/19,1050-4,B6-Cohoused,Unknown,1050,umn,Jess,50.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+157,unknown,2/7/19,1050-6,B6-Cohoused,Unknown,1050,umn,Jess,50.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Equiv,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+158,unknown,2/7/19,1050-7,B6-Cohoused,Unknown,1050,umn,Jess,33.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Equiv,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+159,unknown,2/7/19,1050-8,B6-Cohoused,Unknown,1050,umn,Jess,37.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+160,unknown,2/28/19,1065-1,Petstore-Cohoused,Unknown,1066,umn,Jess,17.7,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Equiv,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+161,unknown,2/28/19,1066-1,B6-Cohoused,Unknown,1066,umn,Jess,49.9,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+162,unknown,2/28/19,1066-2,B6-Cohoused,Unknown,1066,umn,Jess,47.5,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+163,unknown,2/28/19,1066-3,B6-Cohoused,Unknown,1066,umn,Jess,56.6,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Equiv,na,na,na,Yes
+164,unknown,2/28/19,1066-4,B6-Cohoused,Unknown,1066,umn,Jess,41.2,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+165,unknown,2/28/19,1065-2,Petstore-Cohoused,Unknown,1067,umn,Jess,18,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Equiv,Equiv,Neg,na,Neg,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+166,unknown,2/28/19,1067-1,B6-Cohoused,Unknown,1067,umn,Jess,48.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+167,unknown,2/28/19,1067-2,B6-Cohoused,Unknown,1067,umn,Jess,62.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+168,unknown,2/28/19,1067-4,B6-Cohoused,Unknown,1067,umn,Jess,63,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+169,unknown,2/28/19,1065-3,Petstore-Cohoused,Unknown,1068,umn,Jess,24.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Equiv,Pos,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+170,unknown,2/28/19,1068-1,B6-Cohoused,Unknown,1068,umn,Jess,63.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+171,unknown,2/28/19,1068-2,B6-Cohoused,Unknown,1068,umn,Jess,59.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+172,unknown,2/28/19,1068-3,B6-Cohoused,Unknown,1068,umn,Jess,59.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+173,unknown,2/28/19,1068-4,B6-Cohoused,Unknown,1068,umn,Jess,59.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+174,unknown,3/6/19,1069-1,Petstore-Cohoused,Unknown,1070,umn,Jess,75.6,Neg,Pos,Equiv,Equiv,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+175,unknown,3/6/19,1070-1,B6-Cohoused,Unknown,1070,umn,Jess,41.4,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Equiv,Pos,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+176,unknown,3/6/19,1070-2,B6-Cohoused,Unknown,1070,umn,Jess,49.4,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+177,unknown,3/6/19,1070-3,B6-Cohoused,Unknown,1070,umn,Jess,35.8,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Neg,Equiv,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+178,unknown,3/6/19,1070-4,B6-Cohoused,Unknown,1070,umn,Jess,43.8,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Equiv,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+179,unknown,3/6/19,1070-5,B6-Cohoused,Unknown,1070,umn,Jess,42.1,Neg,Neg,Neg,Neg,Neg,Equiv,na,na,Neg,Neg,Neg,Pos,Equiv,Pos,Neg,na,Equiv,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+180,unknown,3/6/19,1070-6,B6-Cohoused,Unknown,1070,umn,Jess,69.1,Neg,Neg,Neg,Neg,Neg,Equiv,na,na,Neg,Neg,Neg,Pos,Equiv,Pos,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+181,unknown,3/6/19,1070-7,B6-Cohoused,Unknown,1070,umn,Jess,52.7,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Equiv,Pos,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+182,unknown,3/6/19,1069-2,Petstore-Cohoused,Unknown,1071,umn,Jess,41.5,Neg,Neg,Pos,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Equiv,Pos,Neg,na,Pos,Pos,Neg,Equiv,Neg,Neg,na,na,na,Yes
+183,unknown,3/6/19,1071-1,B6-Cohoused,Unknown,1071,umn,Jess,31.7,Neg,Equiv,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+184,unknown,3/6/19,1071-2,B6-Cohoused,Unknown,1071,umn,Jess,29.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+185,unknown,3/6/19,1071-3,B6-Cohoused,Unknown,1071,umn,Jess,30.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+186,unknown,3/6/19,1071-4,B6-Cohoused,Unknown,1071,umn,Jess,31.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+187,unknown,3/6/19,1071-5,B6-Cohoused,Unknown,1071,umn,Jess,45,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+188,unknown,3/6/19,1071-7,B6-Cohoused,Unknown,1071,umn,Jess,37.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+189,unknown,3/6/19,1071-8,B6-Cohoused,Unknown,1071,umn,Jess,36.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+190,unknown,3/15/19,1078-1,Petstore-Cohoused,Unknown,1079,umn,Jess,23.5,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Equiv,Pos,Equiv,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+191,unknown,3/15/19,1079-1,B6-Cohoused,Unknown,1079,umn,Jess,54.3,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+192,unknown,3/15/19,1079-2,B6-Cohoused,Unknown,1079,umn,Jess,39.9,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+193,unknown,3/15/19,1079-5,B6-Cohoused,Unknown,1079,umn,Jess,44.7,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+194,unknown,3/15/19,1079-7,B6-Cohoused,Unknown,1079,umn,Jess,33.7,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+195,unknown,3/15/19,1078-2,Petstore-Cohoused,Unknown,1080,umn,Jess,16.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Pos,na,na,na,Yes
+196,unknown,3/15/19,1080-1,B6-Cohoused,Unknown,1080,umn,Jess,30.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+197,unknown,3/15/19,1080-2,B6-Cohoused,Unknown,1080,umn,Jess,25,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+198,unknown,3/15/19,1080-3,B6-Cohoused,Unknown,1080,umn,Jess,22.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+199,unknown,3/15/19,1080-4,B6-Cohoused,Unknown,1080,umn,Jess,43.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+200,unknown,3/15/19,1080-5,B6-Cohoused,Unknown,1080,umn,Jess,30.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+201,unknown,3/15/19,1080-6,B6-Cohoused,Unknown,1080,umn,Jess,25.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+202,unknown,3/15/19,1080-7,B6-Cohoused,Unknown,1080,umn,Jess,30.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+203,unknown,3/15/19,1078-3,Petstore-Cohoused,Unknown,1081,umn,Jess,54.3,Neg,Pos,Pos,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Pos,Equiv,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+204,unknown,3/15/19,1081-4,B6-Cohoused,Unknown,1081,umn,Jess,32.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+205,unknown,3/15/19,1081-7,B6-Cohoused,Unknown,1081,umn,Jess,40.2,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+206,unknown,3/15/19,1078-4,Petstore-Cohoused,Unknown,1082,umn,Jess,26.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Equiv,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+207,unknown,3/15/19,1082-1,B6-Cohoused,Unknown,1082,umn,Jess,42,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+208,unknown,3/15/19,1082-3,B6-Cohoused,Unknown,1082,umn,Jess,44,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+209,unknown,3/15/19,1082-4,B6-Cohoused,Unknown,1082,umn,Jess,44.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+210,unknown,3/15/19,1082-5,B6-Cohoused,Unknown,1082,umn,Jess,41.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Equiv,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+211,unknown,3/15/19,1082-7,B6-Cohoused,Unknown,1082,umn,Jess,44.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Equiv,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+212,unknown,3/29/19,1096-3,Petstore-Cohoused,Unknown,1102,umn,Jess,67.9,Neg,Pos,Pos,Neg,Neg,Neg,na,na,Neg,Equiv,Pos,Pos,Equiv,Equiv,Neg,na,Pos,Pos,Neg,Equiv,Neg,Neg,na,na,na,Yes
+213,unknown,3/29/19,1102-1,B6-Cohoused,Unknown,1102,umn,Jess,61.8,Neg,Pos,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+214,unknown,3/29/19,1102-2,B6-Cohoused,Unknown,1102,umn,Jess,81,Neg,Pos,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+215,unknown,3/29/19,1102-3,B6-Cohoused,Unknown,1102,umn,Jess,69.2,Neg,Pos,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+216,unknown,3/29/19,1102-4,B6-Cohoused,Unknown,1102,umn,Jess,69.6,Neg,Pos,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+217,unknown,4/11/19,1110-2,Petstore-Cohoused,Unknown,1112,umn,Jess,56.4,Pos,Pos,Equiv,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Equiv,Neg,na,na,na,Yes
+218,unknown,4/11/19,1112-1,B6-Cohoused,Unknown,1112,umn,Jess,61.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+219,unknown,4/11/19,1112-2,B6-Cohoused,Unknown,1112,umn,Jess,57.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+220,unknown,4/11/19,1110-3,Petstore-Cohoused,Unknown,1113,umn,Jess,42.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Equiv,Equiv,Equiv,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Pos,na,na,na,Yes
+221,unknown,4/11/19,1113-2,B6-Cohoused,Unknown,1113,umn,Jess,37.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+222,unknown,4/11/19,1113-3,B6-Cohoused,Unknown,1113,umn,Jess,29.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+223,unknown,4/11/19,1110-4,Petstore-Cohoused,Unknown,1114,umn,Jess,64.3,Neg,Pos,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+224,unknown,4/11/19,1114-2,B6-Cohoused,Unknown,1114,umn,Jess,37.2,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Equiv,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+225,unknown,4/11/19,1114-3,B6-Cohoused,Unknown,1114,umn,Jess,35.2,Neg,Pos,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Equiv,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+226,unknown,4/11/19,1110-5,Petstore-Cohoused,Unknown,1115,umn,Jess,69.9,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Equiv,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+227,unknown,4/11/19,1115-1,B6-Cohoused,Unknown,1115,umn,Jess,55.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Neg,Pos,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+228,unknown,4/18/19,1116-4,Petstore-Cohoused,Unknown,1119,umn,Jess,34.1,Neg,Neg,Equiv,Pos,Neg,Equiv,na,na,Neg,Pos,Pos,Neg,Equiv,Pos,Neg,na,Equiv,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+229,unknown,4/18/19,1119-1,B6-Cohoused,Unknown,1119,umn,Jess,46.1,Neg,Neg,Neg,Pos,Neg,Equiv,na,na,Neg,Pos,Pos,Neg,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+230,unknown,4/18/19,1119-2,B6-Cohoused,Unknown,1119,umn,Jess,36.3,Neg,Neg,Neg,Pos,Neg,Equiv,na,na,Neg,Pos,Pos,Neg,Pos,Neg,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+231,unknown,4/18/19,1119-3,B6-Cohoused,Unknown,1119,umn,Jess,36.4,Neg,Neg,Neg,Pos,Neg,Equiv,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+232,unknown,4/18/19,1119-4,B6-Cohoused,Unknown,1119,umn,Jess,42,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+233,unknown,4/18/19,1119-5,B6-Cohoused,Unknown,1119,umn,Jess,34.3,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Equiv,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+234,unknown,4/18/19,1119-6,B6-Cohoused,Unknown,1119,umn,Jess,39,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Equiv,Equiv,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+235,unknown,4/18/19,1119-7,B6-Cohoused,Unknown,1119,umn,Jess,37.2,Neg,Neg,Neg,Pos,Neg,Equiv,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+236,unknown,4/18/19,1119-8,B6-Cohoused,Unknown,1119,umn,Jess,36.9,Neg,Neg,Neg,Pos,Neg,Equiv,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+237,unknown,5/1/19,1128-1,Petstore-Cohoused,Unknown,1129,umn,Jess,69.8,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Equiv,Equiv,Neg,na,Pos,Equiv,Neg,Neg,Neg,Equiv,na,na,na,Yes
+238,unknown,5/1/19,1129-1,B6-Cohoused,Unknown,1129,umn,Jess,41.8,Neg,Neg,Neg,Pos,Neg,Equiv,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+239,unknown,5/1/19,1129-2,B6-Cohoused,Unknown,1129,umn,Jess,38.6,Neg,Neg,Neg,Pos,Neg,Equiv,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+240,unknown,5/1/19,1129-3,B6-Cohoused,Unknown,1129,umn,Jess,47,Neg,Neg,Neg,Pos,Neg,Equiv,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+241,unknown,5/1/19,1129-4,B6-Cohoused,Unknown,1129,umn,Jess,36.3,Neg,Neg,Neg,Pos,Neg,Equiv,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+242,unknown,5/1/19,1129-5,B6-Cohoused,Unknown,1129,umn,Jess,35.7,Neg,Neg,Neg,Pos,Neg,Equiv,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+243,unknown,5/1/19,1129-6,B6-Cohoused,Unknown,1129,umn,Jess,32.5,Neg,Neg,Neg,Pos,Neg,Equiv,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+244,unknown,5/1/19,1129-7,B6-Cohoused,Unknown,1129,umn,Jess,46.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+245,unknown,5/1/19,1129-8,B6-Cohoused,Unknown,1129,umn,Jess,36.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Equiv,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+246,unknown,5/1/19,1128-2,Petstore-Cohoused,Unknown,1130,umn,Jess,73.5,Neg,Pos,Neg,Pos,Neg,Equiv,na,na,Neg,Pos,Neg,Pos,Equiv,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+247,unknown,5/1/19,1130-1,B6-Cohoused,Unknown,1130,umn,Jess,46.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+248,unknown,5/1/19,1130-2,B6-Cohoused,Unknown,1130,umn,Jess,33.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+249,unknown,5/1/19,1130-3,B6-Cohoused,Unknown,1130,umn,Jess,40.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+250,unknown,5/1/19,1130-4,B6-Cohoused,Unknown,1130,umn,Jess,35.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+251,unknown,5/1/19,1130-5,B6-Cohoused,Unknown,1130,umn,Jess,53.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+252,unknown,5/1/19,1130-6,B6-Cohoused,Unknown,1130,umn,Jess,39.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+253,unknown,5/1/19,1130-7,B6-Cohoused,Unknown,1130,umn,Jess,45,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+254,unknown,5/23/19,1140-1,Petstore-Cohoused,Unknown,1141,umn,Jess,22.7,Neg,Neg,Equiv,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Equiv,Equiv,Neg,na,Pos,Equiv,Neg,Neg,Neg,Equiv,na,na,na,Yes
+255,unknown,5/23/19,1141-1,B6-Cohoused,Unknown,1141,umn,Jess,39.2,Neg,Neg,Neg,Pos,Neg,Equiv,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+256,unknown,5/23/19,1141-2,B6-Cohoused,Unknown,1141,umn,Jess,44.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+257,unknown,5/23/19,1141-3,B6-Cohoused,Unknown,1141,umn,Jess,38.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+258,unknown,5/23/19,1141-4,B6-Cohoused,Unknown,1141,umn,Jess,34.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+259,unknown,5/23/19,1140-2,Petstore-Cohoused,Unknown,1142,umn,Jess,28.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Equiv,Equiv,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+260,unknown,5/23/19,1142-1,B6-Cohoused,Unknown,1142,umn,Jess,40.5,Neg,Neg,Neg,Pos,Neg,Equiv,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+261,unknown,5/23/19,1142-2,B6-Cohoused,Unknown,1142,umn,Jess,27.9,Neg,Neg,Neg,Pos,Neg,Equiv,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+262,unknown,5/23/19,1140-3,Petstore-Cohoused,Unknown,1143,umn,Jess,44.3,Equiv,Pos,Equiv,Neg,Neg,Neg,na,na,Neg,Equiv,Pos,Pos,Neg,Pos,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+263,unknown,5/23/19,1143-1,B6-Cohoused,Unknown,1143,umn,Jess,45.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+264,unknown,5/23/19,1140-4,Petstore-Cohoused,Unknown,1144,umn,Jess,42.3,Neg,Neg,Pos,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Equiv,Equiv,Equiv,Neg,na,Pos,Equiv,Neg,Neg,Neg,Pos,na,na,na,Yes
+265,unknown,5/23/19,1144-1,B6-Cohoused,Unknown,1144,umn,Jess,44.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+266,unknown,5/23/19,1144-2,B6-Cohoused,Unknown,1144,umn,Jess,53.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Equiv,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+267,unknown,5/23/19,1144-3,B6-Cohoused,Unknown,1144,umn,Jess,51.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+268,unknown,5/23/19,1144-4,B6-Cohoused,Unknown,1144,umn,Jess,60.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+269,unknown,5/23/19,1144-5,B6-Cohoused,Unknown,1144,umn,Jess,51.5,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+270,unknown,5/23/19,1144-6,B6-Cohoused,Unknown,1144,umn,Jess,53,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+271,unknown,5/23/19,1144-7,B6-Cohoused,Unknown,1144,umn,Jess,59,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Equiv,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+272,unknown,5/23/19,1144-8,B6-Cohoused,Unknown,1144,umn,Jess,45,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+273,unknown,5/23/19,1140-5,Petstore-Cohoused,Unknown,1145,umn,Jess,45.5,Pos,Neg,Equiv,Equiv,Neg,Neg,na,na,Neg,Equiv,Pos,Neg,Pos,Equiv,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+274,unknown,5/23/19,1145-2,B6-Cohoused,Unknown,1145,umn,Jess,37.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+275,unknown,5/23/19,1145-4,B6-Cohoused,Unknown,1145,umn,Jess,23,Neg,Neg,Neg,Equiv,Neg,Equiv,na,na,Neg,Equiv,Equiv,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+276,unknown,5/23/19,1145-5,B6-Cohoused,Unknown,1145,umn,Jess,59.9,Neg,Neg,Neg,Equiv,Neg,Equiv,na,na,Neg,Equiv,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+277,unknown,5/23/19,1145-7,B6-Cohoused,Unknown,1145,umn,Jess,32.3,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Equiv,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+278,unknown,5/23/19,1145-8,B6-Cohoused,Unknown,1145,umn,Jess,15.8,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Equiv,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+279,unknown,5/31/19,1146-1,Petstore-Cohoused,Unknown,1147,umn,Jess,31.6,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+280,unknown,5/31/19,1147-1,B6-Cohoused,Unknown,1147,umn,Jess,51.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+281,unknown,5/31/19,1147-2,B6-Cohoused,Unknown,1147,umn,Jess,47.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+282,unknown,5/31/19,1147-3,B6-Cohoused,Unknown,1147,umn,Jess,50.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+283,unknown,5/31/19,1147-4,B6-Cohoused,Unknown,1147,umn,Jess,42.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+284,unknown,5/31/19,1146-2,Petstore-Cohoused,Unknown,1148,umn,Jess,63.5,Neg,Pos,Neg,Neg,Pos,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+285,unknown,5/31/19,1148-1,B6-Cohoused,Unknown,1148,umn,Jess,48.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+286,unknown,5/31/19,1148-2,B6-Cohoused,Unknown,1148,umn,Jess,49.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+287,unknown,5/31/19,1148-3,B6-Cohoused,Unknown,1148,umn,Jess,48.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+288,unknown,5/31/19,1148-4,B6-Cohoused,Unknown,1148,umn,Jess,51.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+289,unknown,5/31/19,1146-3,Petstore-Cohoused,Unknown,1149,umn,Jess,27.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+290,unknown,5/31/19,1149-1,B6-Cohoused,Unknown,1149,umn,Jess,30.6,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+291,unknown,5/31/19,1149-2,B6-Cohoused,Unknown,1149,umn,Jess,48.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+292,unknown,5/31/19,1149-3,B6-Cohoused,Unknown,1149,umn,Jess,49,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+293,unknown,6/6/19,1153-2,Petstore-Cohoused,Unknown,1154,umn,Jess,36.7,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Pos,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+294,unknown,6/6/19,1154-1,B6-Cohoused,Unknown,1154,umn,Jess,42.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+295,unknown,6/6/19,1154-2,B6-Cohoused,Unknown,1154,umn,Jess,39.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+296,unknown,6/6/19,1154-3,B6-Cohoused,Unknown,1154,umn,Jess,51.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+297,unknown,6/6/19,1154-4,B6-Cohoused,Unknown,1154,umn,Jess,43.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Pos,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+298,unknown,6/6/19,1153-3,Petstore-Cohoused,Unknown,1155,umn,Jess,27.8,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Equiv,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Equiv,na,na,na,Yes
+299,unknown,6/6/19,1155-1,B6-Cohoused,Unknown,1155,umn,Jess,46.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+300,unknown,6/6/19,1155-2,B6-Cohoused,Unknown,1155,umn,Jess,47.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+301,unknown,6/6/19,1155-3,B6-Cohoused,Unknown,1155,umn,Jess,49.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+302,unknown,6/6/19,1155-4,B6-Cohoused,Unknown,1155,umn,Jess,40.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+303,unknown,6/6/19,1153-4,Petstore-Cohoused,Unknown,1156,umn,Jess,26.4,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+304,unknown,6/6/19,1156-1,B6-Cohoused,Unknown,1156,umn,Jess,37.3,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+305,unknown,6/6/19,1156-2,B6-Cohoused,Unknown,1156,umn,Jess,40,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+306,unknown,6/6/19,1156-3,B6-Cohoused,Unknown,1156,umn,Jess,36.1,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+307,unknown,6/6/19,1156-4,B6-Cohoused,Unknown,1156,umn,Jess,31.6,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+308,unknown,6/6/19,1153-5,Petstore-Cohoused,Unknown,1157,umn,Jess,37.4,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+309,unknown,6/6/19,1157-1,B6-Cohoused,Unknown,1157,umn,Jess,48,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+310,unknown,6/6/19,1157-2,B6-Cohoused,Unknown,1157,umn,Jess,46.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+311,unknown,6/6/19,1157-3,B6-Cohoused,Unknown,1157,umn,Jess,54.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+312,unknown,6/6/19,1157-4,B6-Cohoused,Unknown,1157,umn,Jess,41.8,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+313,unknown,6/6/19,1153-6,Petstore-Cohoused,Unknown,1158,umn,Jess,25.2,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+314,unknown,6/6/19,1158-1,B6-Cohoused,Unknown,1158,umn,Jess,32.3,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+315,unknown,6/6/19,1158-2,B6-Cohoused,Unknown,1158,umn,Jess,46.5,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+316,unknown,6/6/19,1158-3,B6-Cohoused,Unknown,1158,umn,Jess,40.1,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+317,unknown,6/6/19,1153-7,Petstore-Cohoused,Unknown,1159,umn,Jess,45.4,Neg,Neg,Equiv,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Equiv,na,na,na,Yes
+318,unknown,6/6/19,1159-1,B6-Cohoused,Unknown,1159,umn,Jess,47.2,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+319,unknown,6/6/19,1159-2,B6-Cohoused,Unknown,1159,umn,Jess,53.1,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+320,unknown,6/6/19,1159-3,B6-Cohoused,Unknown,1159,umn,Jess,50.6,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Equiv,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+321,unknown,6/6/19,1159-4,B6-Cohoused,Unknown,1159,umn,Jess,63.3,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+322,unknown,6/6/19,1153-8,Petstore-Cohoused,Unknown,1160,umn,Jess,64.7,Neg,Pos,Neg,Neg,Pos,Neg,na,na,Neg,Neg,Pos,Pos,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+323,unknown,6/6/19,1160-1,B6-Cohoused,Unknown,1160,umn,Jess,59.3,Neg,Neg,Neg,Pos,Pos,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+324,unknown,6/6/19,1160-2,B6-Cohoused,Unknown,1160,umn,Jess,59.9,Neg,Neg,Neg,Pos,Pos,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+325,unknown,6/6/19,1160-3,B6-Cohoused,Unknown,1160,umn,Jess,33.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+326,unknown,6/6/19,1160-4,B6-Cohoused,Unknown,1160,umn,Jess,74.7,Neg,Neg,Neg,Pos,Pos,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+327,unknown,6/13/19,1161-1,Petstore-Cohoused,Unknown,1162,umn,Jess,28.1,Neg,Neg,Pos,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Pos,Equiv,Neg,Pos,Neg,Pos,na,na,na,Yes
+328,unknown,6/13/19,1162-3,B6-Cohoused,Unknown,1162,umn,Jess,62.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Equiv,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Yes
+329,unknown,6/13/19,1162-4,B6-Cohoused,Unknown,1162,umn,Jess,45.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Equiv,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Yes
+330,unknown,6/13/19,1162-6,B6-Cohoused,Unknown,1162,umn,Jess,54.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Equiv,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Yes
+331,unknown,6/13/19,1161-2,Petstore-Cohoused,Unknown,1163,umn,Jess,17.2,Neg,Neg,Pos,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Pos,Equiv,Neg,Equiv,Neg,Pos,na,na,na,Yes
+332,unknown,6/13/19,1163-2,B6-Cohoused,Unknown,1163,umn,Jess,55.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Equiv,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+333,unknown,6/13/19,1163-6,B6-Cohoused,Unknown,1163,umn,Jess,49.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+334,unknown,6/13/19,1163-8,B6-Cohoused,Unknown,1163,umn,Jess,59.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Equiv,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+335,unknown,6/13/19,1161-4,Petstore-Cohoused,Unknown,1165,umn,Jess,29.9,Neg,Neg,Pos,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+336,unknown,6/13/19,1165-1,B6-Cohoused,Unknown,1165,umn,Jess,53,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+337,unknown,6/13/19,1165-2,B6-Cohoused,Unknown,1165,umn,Jess,53.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+338,unknown,6/13/19,1165-5,B6-Cohoused,Unknown,1165,umn,Jess,50.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Equiv,Pos,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+339,unknown,6/13/19,1165-6,B6-Cohoused,Unknown,1165,umn,Jess,41.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Equiv,Pos,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+340,unknown,6/13/19,1165-7,B6-Cohoused,Unknown,1165,umn,Jess,49.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+341,unknown,7/3/19,1187-1,Petstore-Cohoused,Unknown,1188,umn,Jess,12.7,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Equiv,Neg,Pos,Equiv,Equiv,Neg,na,Pos,Equiv,Neg,Neg,Neg,Pos,na,na,na,Yes
+342,unknown,7/3/19,1188-1,B6-Cohoused,Unknown,1188,umn,Jess,48.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Neg,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+343,unknown,7/3/19,1188-2,B6-Cohoused,Unknown,1188,umn,Jess,44.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+344,unknown,7/3/19,1188-3,B6-Cohoused,Unknown,1188,umn,Jess,45.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Neg,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+345,unknown,7/3/19,1188-4,B6-Cohoused,Unknown,1188,umn,Jess,41.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Neg,Pos,Neg,Neg,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+346,unknown,7/3/19,1188-5,B6-Cohoused,Unknown,1188,umn,Jess,26,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+347,unknown,7/3/19,1187-2,Petstore-Cohoused,Unknown,1189,umn,Jess,27.4,Pos,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+348,unknown,7/3/19,1189-1,B6-Cohoused,Unknown,1189,umn,Jess,45,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+349,unknown,7/3/19,1189-2,B6-Cohoused,Unknown,1189,umn,Jess,44.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+350,unknown,7/3/19,1189-3,B6-Cohoused,Unknown,1189,umn,Jess,51.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+351,unknown,7/3/19,1189-4,B6-Cohoused,Unknown,1189,umn,Jess,34.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+352,unknown,7/3/19,1189-5,B6-Cohoused,Unknown,1189,umn,Jess,40.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+353,unknown,7/3/19,1189-6,B6-Cohoused,Unknown,1189,umn,Jess,46.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+354,unknown,7/18/19,1194-1,Petstore-Cohoused,Unknown,1195,umn,Jess,17.4,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Equiv,na,na,na,Yes
+355,unknown,7/18/19,1195-1,B6-Cohoused,Unknown,1195,umn,Jess,39.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+356,unknown,7/18/19,1195-2,B6-Cohoused,Unknown,1195,umn,Jess,40.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+357,unknown,7/18/19,1195-3,B6-Cohoused,Unknown,1195,umn,Jess,50,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+358,unknown,7/18/19,1195-4,B6-Cohoused,Unknown,1195,umn,Jess,58,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+359,unknown,7/18/19,1194-2,Petstore-Cohoused,Unknown,1196,umn,Jess,22,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Pos,Neg,na,Pos,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+360,unknown,7/18/19,1196-1,B6-Cohoused,Unknown,1196,umn,Jess,62.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+361,unknown,7/18/19,1196-3,B6-Cohoused,Unknown,1196,umn,Jess,43.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+362,unknown,7/18/19,1196-4,B6-Cohoused,Unknown,1196,umn,Jess,45.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+363,unknown,7/18/19,1196-5,B6-Cohoused,Unknown,1196,umn,Jess,56.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+364,unknown,7/18/19,1196-6,B6-Cohoused,Unknown,1196,umn,Jess,50.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+365,unknown,7/18/19,1196-7,B6-Cohoused,Unknown,1196,umn,Jess,54.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+366,unknown,7/18/19,1196-8,B6-Cohoused,Unknown,1196,umn,Jess,52.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+367,unknown,7/18/19,1194-3,Petstore-Cohoused,Unknown,1197,umn,Jess,20.3,Equiv,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Pos,Pos,Neg,na,Pos,Neg,Neg,Neg,Equiv,Pos,na,na,na,Yes
+368,unknown,7/18/19,1197-1,B6-Cohoused,Unknown,1197,umn,Jess,27.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+369,unknown,7/18/19,1197-2,B6-Cohoused,Unknown,1197,umn,Jess,30.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+370,unknown,7/18/19,1197-3,B6-Cohoused,Unknown,1197,umn,Jess,23.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+371,unknown,7/18/19,1197-4,B6-Cohoused,Unknown,1197,umn,Jess,31.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+372,unknown,7/18/19,1197-5,B6-Cohoused,Unknown,1197,umn,Jess,29.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+373,unknown,7/18/19,1197-6,B6-Cohoused,Unknown,1197,umn,Jess,34.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+374,unknown,7/18/19,1197-7,B6-Cohoused,Unknown,1197,umn,Jess,30.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+375,unknown,7/18/19,1197-8,B6-Cohoused,Unknown,1197,umn,Jess,40.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+376,unknown,7/18/19,1194-4,Petstore-Cohoused,Unknown,1198,umn,Jess,35.3,Neg,Neg,Pos,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Pos,Pos,Pos,Neg,na,Pos,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+377,unknown,7/18/19,1198-3,B6-Cohoused,Unknown,1198,umn,Jess,50.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+378,unknown,8/8/19,1209-1,Petstore-Cohoused,Unknown,1210,umn,Jess,22,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Equiv,Pos,Neg,na,Neg,Equiv,Neg,Neg,Neg,Equiv,na,na,na,Yes
+379,unknown,8/8/19,1210-1,B6-Cohoused,Unknown,1210,umn,Jess,24.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+380,unknown,8/8/19,1210-2,B6-Cohoused,Unknown,1210,umn,Jess,29.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+381,unknown,8/8/19,1210-3,B6-Cohoused,Unknown,1210,umn,Jess,30.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+382,unknown,8/8/19,1210-4,B6-Cohoused,Unknown,1210,umn,Jess,26.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+383,unknown,8/8/19,1209-2,Petstore-Cohoused,Unknown,1211,umn,Jess,18.4,Neg,Neg,Equiv,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+384,unknown,8/8/19,1211-1,B6-Cohoused,Unknown,1211,umn,Jess,50,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+385,unknown,8/8/19,1211-2,B6-Cohoused,Unknown,1211,umn,Jess,37.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+386,unknown,8/8/19,1211-3,B6-Cohoused,Unknown,1211,umn,Jess,52.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+387,unknown,8/22/19,1218-2,Petstore-Cohoused,Unknown,1220,umn,Jess,16.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Equiv,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+388,unknown,8/22/19,1220-1,B6-Cohoused,Unknown,1220,umn,Jess,40.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+389,unknown,8/22/19,1220-2,B6-Cohoused,Unknown,1220,umn,Jess,40.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Pos,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+390,unknown,8/22/19,1220-3,B6-Cohoused,Unknown,1220,umn,Jess,42.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Equiv,Equiv,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+391,unknown,8/22/19,1218-3,Petstore-Cohoused,Unknown,1221,umn,Jess,,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+392,unknown,8/22/19,1221-1,B6-Cohoused,Unknown,1221,umn,Jess,39.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+393,unknown,8/22/19,1221-2,B6-Cohoused,Unknown,1221,umn,Jess,41.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+394,unknown,8/22/19,1221-3,B6-Cohoused,Unknown,1221,umn,Jess,44.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Equiv,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+395,unknown,8/22/19,1221-4,B6-Cohoused,Unknown,1221,umn,Jess,36.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+396,unknown,8/22/19,1221-5,B6-Cohoused,Unknown,1221,umn,Jess,52.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+397,unknown,8/22/19,1221-6,B6-Cohoused,Unknown,1221,umn,Jess,35.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+398,unknown,8/22/19,1221-7,B6-Cohoused,Unknown,1221,umn,Jess,28.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+399,unknown,8/22/19,1218-4,Petstore-Cohoused,Unknown,1222,umn,Jess,11.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Neg,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+400,unknown,8/22/19,1222-1,B6-Cohoused,Unknown,1222,umn,Jess,38.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+401,unknown,8/22/19,1222-2,B6-Cohoused,Unknown,1222,umn,Jess,33.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+402,unknown,8/22/19,1222-3,B6-Cohoused,Unknown,1222,umn,Jess,32.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+403,unknown,8/22/19,1222-4,B6-Cohoused,Unknown,1222,umn,Jess,40.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+404,unknown,8/22/19,1222-5,B6-Cohoused,Unknown,1222,umn,Jess,44.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+405,unknown,8/22/19,1218-5,Petstore-Cohoused,Unknown,1223,umn,Jess,30.2,Neg,Neg,Pos,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Pos,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+406,unknown,8/22/19,1223-1,B6-Cohoused,Unknown,1223,umn,Jess,39,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Pos,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+407,unknown,8/22/19,1223-2,B6-Cohoused,Unknown,1223,umn,Jess,33.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Pos,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+408,unknown,8/22/19,1223-3,B6-Cohoused,Unknown,1223,umn,Jess,44.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Pos,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+409,unknown,8/22/19,1223-4,B6-Cohoused,Unknown,1223,umn,Jess,39.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+410,unknown,8/22/19,1223-5,B6-Cohoused,Unknown,1223,umn,Jess,38.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Pos,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+411,unknown,8/22/19,1223-6,B6-Cohoused,Unknown,1223,umn,Jess,32.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+412,unknown,8/22/19,1223-7,B6-Cohoused,Unknown,1223,umn,Jess,40.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+413,unknown,8/22/19,1223-8,B6-Cohoused,Unknown,1223,umn,Jess,36.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Pos,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+414,unknown,8/22/19,1218-6,Petstore-Cohoused,Unknown,1224,umn,Jess,17.9,Neg,Neg,Pos,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Pos,Equiv,Neg,na,Pos,Equiv,Neg,Neg,Neg,Pos,na,na,na,Yes
+415,unknown,8/22/19,1224-1,B6-Cohoused,Unknown,1224,umn,Jess,29,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+416,unknown,8/22/19,1224-2,B6-Cohoused,Unknown,1224,umn,Jess,23.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+417,unknown,8/22/19,1224-3,B6-Cohoused,Unknown,1224,umn,Jess,21.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+418,unknown,8/22/19,1224-4,B6-Cohoused,Unknown,1224,umn,Jess,24.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+419,unknown,10/3/19,1238-4,Petstore-Cohoused,Unknown,1242,umn,Jess,38.1,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+420,unknown,10/3/19,1242-1,B6-Cohoused,Unknown,1242,umn,Jess,53.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Equiv,Neg,na,na,na,Yes
+421,unknown,10/3/19,1242-2,B6-Cohoused,Unknown,1242,umn,Jess,58.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Equiv,Neg,na,na,na,Yes
+422,unknown,10/3/19,1242-3,B6-Cohoused,Unknown,1242,umn,Jess,50.6,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+423,unknown,10/3/19,1242-4,B6-Cohoused,Unknown,1242,umn,Jess,42.9,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+424,unknown,10/3/19,1242-5,B6-Cohoused,Unknown,1242,umn,Jess,50,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Pos,Neg,na,Neg,Neg,Neg,Neg,Equiv,Neg,na,na,na,Yes
+425,unknown,10/3/19,1242-6,B6-Cohoused,Unknown,1242,umn,Jess,53.9,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+426,unknown,10/3/19,1242-7,B6-Cohoused,Unknown,1242,umn,Jess,53.7,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+427,unknown,10/3/19,1238-5,Petstore-Cohoused,Unknown,1243,umn,Jess,,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+428,unknown,10/3/19,1243-2,B6-Cohoused,Unknown,1243,umn,Jess,44.3,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+429,unknown,10/3/19,1243-3,B6-Cohoused,Unknown,1243,umn,Jess,36.2,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+430,unknown,10/3/19,1243-4,B6-Cohoused,Unknown,1243,umn,Jess,46.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Equiv,Neg,na,na,na,Yes
+431,unknown,10/3/19,1243-5,B6-Cohoused,Unknown,1243,umn,Jess,60.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Equiv,Neg,na,na,na,Yes
+432,unknown,10/3/19,1238-6,Petstore-Cohoused,Unknown,1244,umn,Jess,23.1,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+433,unknown,10/3/19,1244-2,B6-Cohoused,Unknown,1244,umn,Jess,59.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Equiv,Neg,na,na,na,Yes
+434,unknown,10/3/19,1244-3,B6-Cohoused,Unknown,1244,umn,Jess,52.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Equiv,Equiv,na,Pos,Pos,Neg,Neg,Equiv,Neg,na,na,na,Yes
+435,unknown,10/3/19,1244-4,B6-Cohoused,Unknown,1244,umn,Jess,49.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Equiv,Neg,na,Pos,Equiv,Neg,Neg,Equiv,Neg,na,na,na,Yes
+436,unknown,10/3/19,1244-5,B6-Cohoused,Unknown,1244,umn,Jess,46.6,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+437,unknown,10/3/19,1244-6,B6-Cohoused,Unknown,1244,umn,Jess,45.7,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+438,unknown,10/3/19,1244-7,B6-Cohoused,Unknown,1244,umn,Jess,44.9,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+439,unknown,10/3/19,1244-8,B6-Cohoused,Unknown,1244,umn,Jess,35.2,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+440,unknown,10/10/19,1251-4,Petstore-Cohoused,Unknown,1255,umn,Jess,21.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Equiv,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Yes
+441,unknown,10/10/19,1255-1,B6-Cohoused,Unknown,1255,umn,Jess,55.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Neg,Neg,na,Neg,Neg,Neg,Equiv,Neg,Pos,na,na,na,Yes
+442,unknown,10/10/19,1255-2,B6-Cohoused,Unknown,1255,umn,Jess,47.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+443,unknown,10/10/19,1255-3,B6-Cohoused,Unknown,1255,umn,Jess,44.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+444,unknown,10/10/19,1255-4,B6-Cohoused,Unknown,1255,umn,Jess,39.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Neg,Neg,na,Neg,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+445,unknown,10/10/19,1255-5,B6-Cohoused,Unknown,1255,umn,Jess,42.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Neg,Neg,na,Neg,Pos,Neg,Pos,Neg,Pos,na,na,na,Yes
+446,unknown,10/10/19,1251-5,Petstore-Cohoused,Unknown,1256,umn,Jess,16.6,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Pos,Pos,na,na,na,Yes
+447,unknown,10/10/19,1256-1,B6-Cohoused,Unknown,1256,umn,Jess,37.1,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Pos,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+448,unknown,10/10/19,1256-2,B6-Cohoused,Unknown,1256,umn,Jess,41.1,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+449,unknown,10/10/19,1256-3,B6-Cohoused,Unknown,1256,umn,Jess,26.6,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Pos,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+450,unknown,10/10/19,1256-4,B6-Cohoused,Unknown,1256,umn,Jess,35.9,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+451,unknown,10/10/19,1256-5,B6-Cohoused,Unknown,1256,umn,Jess,44,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Pos,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+452,unknown,10/10/19,1256-6,B6-Cohoused,Unknown,1256,umn,Jess,41.9,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+453,unknown,10/10/19,1256-7,B6-Cohoused,Unknown,1256,umn,Jess,47.3,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Pos,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+454,unknown,10/10/19,1256-8,B6-Cohoused,Unknown,1256,umn,Jess,40.3,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Equiv,Equiv,Pos,Neg,na,Equiv,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+455,unknown,10/10/19,1251-6,Petstore-Cohoused,Unknown,1257,umn,Jess,35.7,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Pos,na,na,na,Yes
+456,unknown,10/10/19,1257-1,B6-Cohoused,Unknown,1257,umn,Jess,52.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Neg,Neg,na,Neg,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+457,unknown,10/10/19,1257-2,B6-Cohoused,Unknown,1257,umn,Jess,52.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Equiv,Neg,na,Equiv,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+458,unknown,10/10/19,1257-3,B6-Cohoused,Unknown,1257,umn,Jess,56.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Equiv,Neg,na,Equiv,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+459,unknown,10/10/19,1257-4,B6-Cohoused,Unknown,1257,umn,Jess,50,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Equiv,Equiv,Neg,na,Equiv,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+460,unknown,10/10/19,1251-7,Petstore-Cohoused,Unknown,1258,umn,Jess,21.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+461,unknown,10/10/19,1258-1,B6-Cohoused,Unknown,1258,umn,Jess,49,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Equiv,Equiv,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+462,unknown,10/10/19,1258-2,B6-Cohoused,Unknown,1258,umn,Jess,62.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Equiv,Pos,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+463,unknown,10/10/19,1258-3,B6-Cohoused,Unknown,1258,umn,Jess,41.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Equiv,Pos,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+464,unknown,10/10/19,1258-4,B6-Cohoused,Unknown,1258,umn,Jess,32.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+465,unknown,10/10/19,1251-9,Petstore-Cohoused,Unknown,1260,umn,Jess,36,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Equiv,Equiv,Neg,na,Equiv,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+466,unknown,10/10/19,1260-1,B6-Cohoused,Unknown,1260,umn,Jess,44.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+467,unknown,10/10/19,1260-2,B6-Cohoused,Unknown,1260,umn,Jess,36.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+468,unknown,10/10/19,1260-3,B6-Cohoused,Unknown,1260,umn,Jess,36,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+469,unknown,10/11/19,1261-5,Petstore-Cohoused,Unknown,1266,umn,Jess,72.4,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Pos,Equiv,Neg,Pos,Neg,Pos,na,na,na,Yes
+470,unknown,10/11/19,1266-1,B6-Cohoused,Unknown,1266,umn,Jess,40.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+471,unknown,10/11/19,1266-2,B6-Cohoused,Unknown,1266,umn,Jess,39.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+472,unknown,10/11/19,1266-3,B6-Cohoused,Unknown,1266,umn,Jess,26.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Pos,na,na,na,Yes
+473,unknown,10/11/19,1266-4,B6-Cohoused,Unknown,1266,umn,Jess,51.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+474,unknown,10/11/19,1266-5,B6-Cohoused,Unknown,1266,umn,Jess,41,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+475,unknown,10/11/19,1266-6,B6-Cohoused,Unknown,1266,umn,Jess,36.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Pos,na,na,na,Yes
+476,unknown,10/11/19,1266-7,B6-Cohoused,Unknown,1266,umn,Jess,59.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Neg,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Pos,na,na,na,Yes
+477,unknown,10/11/19,1261-6,Petstore-Cohoused,Unknown,1267,umn,Jess,68.1,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Neg,Pos,Pos,Neg,na,Pos,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+478,unknown,10/11/19,1267-1,B6-Cohoused,Unknown,1267,umn,Jess,49.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+479,unknown,10/11/19,1267-2,B6-Cohoused,Unknown,1267,umn,Jess,45.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+480,unknown,10/11/19,1267-3,B6-Cohoused,Unknown,1267,umn,Jess,49.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+481,unknown,10/11/19,1267-4,B6-Cohoused,Unknown,1267,umn,Jess,32.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+482,unknown,10/11/19,1267-5,B6-Cohoused,Unknown,1267,umn,Jess,36.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+483,unknown,10/11/19,1267-6,B6-Cohoused,Unknown,1267,umn,Jess,35.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+484,unknown,10/17/19,1268-1,Petstore-Cohoused,Unknown,1269,umn,Jess,15.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Pos,Equiv,Equiv,Neg,na,Neg,Equiv,Neg,Pos,Neg,Pos,na,na,na,Yes
+485,unknown,10/17/19,1269-1,B6-Cohoused,Unknown,1269,umn,Jess,36.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+486,unknown,10/17/19,1269-2,B6-Cohoused,Unknown,1269,umn,Jess,38.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+487,unknown,10/17/19,1269-3,B6-Cohoused,Unknown,1269,umn,Jess,41.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+488,unknown,10/17/19,1269-4,B6-Cohoused,Unknown,1269,umn,Jess,36.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+489,unknown,10/17/19,1269-5,B6-Cohoused,Unknown,1269,umn,Jess,43.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+490,unknown,10/17/19,1269-6,B6-Cohoused,Unknown,1269,umn,Jess,46.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+491,unknown,10/17/19,1269-7,B6-Cohoused,Unknown,1269,umn,Jess,42,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+492,unknown,10/17/19,1269-8,B6-Cohoused,Unknown,1269,umn,Jess,30.7,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+493,unknown,10/17/19,1268-2,Petstore-Cohoused,Unknown,1270,umn,Jess,14.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Equiv,Pos,Neg,na,Pos,Neg,Neg,Neg,Neg,Equiv,na,na,na,Yes
+494,unknown,10/17/19,1270-1,B6-Cohoused,Unknown,1270,umn,Jess,43.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+495,unknown,10/17/19,1270-2,B6-Cohoused,Unknown,1270,umn,Jess,47.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+496,unknown,10/17/19,1270-3,B6-Cohoused,Unknown,1270,umn,Jess,51.7,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+497,unknown,10/17/19,1270-4,B6-Cohoused,Unknown,1270,umn,Jess,38.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+498,unknown,10/17/19,1270-5,B6-Cohoused,Unknown,1270,umn,Jess,48.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+499,unknown,10/17/19,1270-6,B6-Cohoused,Unknown,1270,umn,Jess,34.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+500,unknown,10/17/19,1270-7,B6-Cohoused,Unknown,1270,umn,Jess,37.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+501,unknown,10/17/19,1270-8,B6-Cohoused,Unknown,1270,umn,Jess,30.2,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+502,unknown,10/17/19,1269-3,Petstore-Cohoused,Unknown,1271,umn,Jess,,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+503,unknown,10/17/19,1271-1,B6-Cohoused,Unknown,1271,umn,Jess,31.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+504,unknown,10/17/19,1271-2,B6-Cohoused,Unknown,1271,umn,Jess,33.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+505,unknown,10/17/19,1271-4,B6-Cohoused,Unknown,1271,umn,Jess,30.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+506,unknown,10/17/19,1271-5,B6-Cohoused,Unknown,1271,umn,Jess,37.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+507,unknown,10/17/19,1271-6,B6-Cohoused,Unknown,1271,umn,Jess,36.4,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+508,unknown,10/17/19,1271-7,B6-Cohoused,Unknown,1271,umn,Jess,32.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+509,unknown,10/17/19,1271-8,B6-Cohoused,Unknown,1271,umn,Jess,41.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+510,unknown,10/17/19,1271-9,B6-Cohoused,Unknown,1271,umn,Jess,36.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+511,unknown,10/24/19,1280-1,Petstore-Cohoused,Unknown,1281,umn,Jess,14.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Equiv,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+512,unknown,10/24/19,1281-1,B6-Cohoused,Unknown,1281,umn,Jess,24.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+513,unknown,10/24/19,1281-2,B6-Cohoused,Unknown,1281,umn,Jess,30.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Equiv,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+514,unknown,10/24/19,1281-3,B6-Cohoused,Unknown,1281,umn,Jess,34.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Equiv,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+515,unknown,10/24/19,1281-4,B6-Cohoused,Unknown,1281,umn,Jess,31.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Equiv,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+516,unknown,10/24/19,1281-5,B6-Cohoused,Unknown,1281,umn,Jess,30.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Equiv,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+517,unknown,10/24/19,1281-6,B6-Cohoused,Unknown,1281,umn,Jess,36.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+518,unknown,10/24/19,1281-7,B6-Cohoused,Unknown,1281,umn,Jess,30.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+519,unknown,10/24/19,1281-8,B6-Cohoused,Unknown,1281,umn,Jess,26,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+520,unknown,10/24/19,1280-2,Petstore-Cohoused,Unknown,1282,umn,Jess,15.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Equiv,Equiv,Neg,na,Pos,Equiv,Neg,Neg,Neg,Equiv,na,na,na,Yes
+521,unknown,10/24/19,1282-1,B6-Cohoused,Unknown,1282,umn,Jess,26.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+522,unknown,10/24/19,1282-2,B6-Cohoused,Unknown,1282,umn,Jess,35.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+523,unknown,10/24/19,1282-3,B6-Cohoused,Unknown,1282,umn,Jess,31,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+524,unknown,10/24/19,1282-4,B6-Cohoused,Unknown,1282,umn,Jess,29.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Equiv,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+525,unknown,10/24/19,1282-5,B6-Cohoused,Unknown,1282,umn,Jess,27.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Equiv,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+526,unknown,10/24/19,1282-6,B6-Cohoused,Unknown,1282,umn,Jess,28.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+527,unknown,10/24/19,1282-7,B6-Cohoused,Unknown,1282,umn,Jess,24.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Equiv,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+528,unknown,10/24/19,1282-8,B6-Cohoused,Unknown,1282,umn,Jess,27.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Equiv,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+529,unknown,10/24/19,1280-3,Petstore-Cohoused,Unknown,1283,umn,Jess,22.7,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Equiv,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Equiv,na,na,na,Yes
+530,unknown,10/24/19,1283-1,B6-Cohoused,Unknown,1283,umn,Jess,35.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+531,unknown,10/24/19,1283-2,B6-Cohoused,Unknown,1283,umn,Jess,30.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+532,unknown,10/24/19,1283-3,B6-Cohoused,Unknown,1283,umn,Jess,40.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+533,unknown,10/24/19,1283-4,B6-Cohoused,Unknown,1283,umn,Jess,26.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+534,unknown,10/24/19,1283-5,B6-Cohoused,Unknown,1283,umn,Jess,38.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+535,unknown,10/24/19,1283-6,B6-Cohoused,Unknown,1283,umn,Jess,41.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+536,unknown,10/24/19,1283-7,B6-Cohoused,Unknown,1283,umn,Jess,43.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+537,unknown,10/24/19,1283-8,B6-Cohoused,Unknown,1283,umn,Jess,41.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+538,unknown,10/24/19,1280-4,Petstore-Cohoused,Unknown,1284,umn,Jess,22.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Pos,Equiv,Equiv,Neg,na,Pos,Equiv,Neg,Neg,Neg,Pos,na,na,na,Yes
+539,unknown,10/24/19,1284-1,B6-Cohoused,Unknown,1284,umn,Jess,25,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+540,unknown,10/24/19,1284-2,B6-Cohoused,Unknown,1284,umn,Jess,32.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+541,unknown,10/24/19,1284-3,B6-Cohoused,Unknown,1284,umn,Jess,42.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+542,unknown,10/24/19,1284-4,B6-Cohoused,Unknown,1284,umn,Jess,38.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+543,unknown,10/24/19,1284-5,B6-Cohoused,Unknown,1284,umn,Jess,35.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+544,unknown,10/24/19,1284-6,B6-Cohoused,Unknown,1284,umn,Jess,33.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+545,unknown,10/24/19,1284-7,B6-Cohoused,Unknown,1284,umn,Jess,34.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+546,unknown,10/31/19,1285-1,Petstore-Cohoused,Unknown,1286,umn,Jess,15.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Equiv,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Pos,na,na,na,Yes
+547,unknown,10/31/19,1286-1,B6-Cohoused,Unknown,1286,umn,Jess,44.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+548,unknown,10/31/19,1286-2,B6-Cohoused,Unknown,1286,umn,Jess,48.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+549,unknown,10/31/19,1286-3,B6-Cohoused,Unknown,1286,umn,Jess,38.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+550,unknown,10/31/19,1286-4,B6-Cohoused,Unknown,1286,umn,Jess,33.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+551,unknown,10/31/19,1286-5,B6-Cohoused,Unknown,1286,umn,Jess,40.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+552,unknown,10/31/19,1285-2,Petstore-Cohoused,Unknown,1287,umn,Jess,27.2,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Equiv,Pos,Pos,Equiv,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Equiv,na,na,na,Yes
+553,unknown,10/31/19,1287-1,B6-Cohoused,Unknown,1287,umn,Jess,42.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Equiv,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+554,unknown,10/31/19,1287-2,B6-Cohoused,Unknown,1287,umn,Jess,49.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+555,unknown,10/31/19,1287-3,B6-Cohoused,Unknown,1287,umn,Jess,41.3,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+556,unknown,10/31/19,1287-4,B6-Cohoused,Unknown,1287,umn,Jess,41.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+557,unknown,10/31/19,1285-3,Petstore-Cohoused,Unknown,1288,umn,Jess,32.2,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Equiv,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+558,unknown,10/31/19,1288-1,B6-Cohoused,Unknown,1288,umn,Jess,31.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Pos,Pos,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+559,unknown,10/31/19,1288-2,B6-Cohoused,Unknown,1288,umn,Jess,32.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Equiv,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+560,unknown,10/31/19,1288-3,B6-Cohoused,Unknown,1288,umn,Jess,25.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Pos,Equiv,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+561,unknown,10/31/19,1288-4,B6-Cohoused,Unknown,1288,umn,Jess,33.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Equiv,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+562,unknown,10/31/19,1288-5,B6-Cohoused,Unknown,1288,umn,Jess,50.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Pos,Pos,Neg,na,Neg,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+563,unknown,10/31/19,1288-6,B6-Cohoused,Unknown,1288,umn,Jess,39.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+564,unknown,10/31/19,1288-7,B6-Cohoused,Unknown,1288,umn,Jess,43,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Equiv,Equiv,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+565,unknown,12/3/19,1309-1,Petstore-Cohoused,Unknown,1311,umn,Jess,19.1,Neg,Neg,Equiv,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Equiv,na,na,na,Yes
+566,unknown,12/3/19,1311-1,B6-Cohoused,Unknown,1311,umn,Jess,52,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+567,unknown,12/3/19,1311-2,B6-Cohoused,Unknown,1311,umn,Jess,51.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Pos,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+568,unknown,12/3/19,1309-2,Petstore-Cohoused,Unknown,1312,umn,Jess,14.3,Neg,Neg,Equiv,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Equiv,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Pos,na,na,na,Yes
+569,unknown,12/3/19,1312-1,B6-Cohoused,Unknown,1312,umn,Jess,52.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Equiv,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+570,unknown,12/3/19,1312-2,B6-Cohoused,Unknown,1312,umn,Jess,44.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+571,unknown,12/3/19,1312-3,B6-Cohoused,Unknown,1312,umn,Jess,55.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+572,unknown,12/3/19,1312-4,B6-Cohoused,Unknown,1312,umn,Jess,64.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+573,unknown,12/3/19,1312-5,B6-Cohoused,Unknown,1312,umn,Jess,53.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+574,unknown,12/3/19,1312-6,B6-Cohoused,Unknown,1312,umn,Jess,44.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+575,unknown,12/3/19,1312-7,B6-Cohoused,Unknown,1312,umn,Jess,49.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+576,unknown,12/3/19,1312-8,B6-Cohoused,Unknown,1312,umn,Jess,44.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Equiv,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+577,unknown,12/3/19,1309-3,Petstore-Cohoused,Unknown,1313,umn,Jess,12.9,Neg,Neg,Pos,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Equiv,Pos,Neg,na,Pos,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+578,unknown,12/3/19,1313-1,B6-Cohoused,Unknown,1313,umn,Jess,51.3,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+579,unknown,12/3/19,1313-2,B6-Cohoused,Unknown,1313,umn,Jess,52.1,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Equiv,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+580,unknown,12/3/19,1313-3,B6-Cohoused,Unknown,1313,umn,Jess,66.7,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+581,unknown,12/3/19,1313-4,B6-Cohoused,Unknown,1313,umn,Jess,57.1,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+582,unknown,12/3/19,1313-5,B6-Cohoused,Unknown,1313,umn,Jess,58.9,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+583,unknown,12/3/19,1313-6,B6-Cohoused,Unknown,1313,umn,Jess,31.4,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+584,unknown,12/3/19,1309-4,Petstore-Cohoused,Unknown,1314,umn,Jess,35.6,Equiv,Neg,Equiv,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+585,unknown,12/3/19,1314-1,B6-Cohoused,Unknown,1314,umn,Jess,46.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+586,unknown,12/3/19,1314-2,B6-Cohoused,Unknown,1314,umn,Jess,39.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+587,unknown,12/3/19,1314-3,B6-Cohoused,Unknown,1314,umn,Jess,40.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Equiv,na,na,na,Yes
+588,unknown,12/3/19,1309-5,Petstore-Cohoused,Unknown,1315,umn,Jess,28.7,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Pos,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+589,unknown,12/3/19,1315-1,B6-Cohoused,Unknown,1315,umn,Jess,47.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+590,unknown,12/3/19,1315-2,B6-Cohoused,Unknown,1315,umn,Jess,54.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+591,unknown,12/3/19,1315-3,B6-Cohoused,Unknown,1315,umn,Jess,58.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Equiv,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+592,unknown,12/3/19,1315-4,B6-Cohoused,Unknown,1315,umn,Jess,60.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+593,unknown,12/3/19,1315-5,B6-Cohoused,Unknown,1315,umn,Jess,70.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+594,unknown,12/3/19,1315-6,B6-Cohoused,Unknown,1315,umn,Jess,57.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Equiv,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+595,unknown,12/3/19,1309-6,Petstore-Cohoused,Unknown,1316,umn,Jess,28.8,Neg,Neg,Equiv,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Pos,Equiv,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+596,unknown,12/3/19,1316-1,B6-Cohoused,Unknown,1316,umn,Jess,58.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Equiv,Pos,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+597,unknown,12/3/19,1316-2,B6-Cohoused,Unknown,1316,umn,Jess,37.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Equiv,Pos,Equiv,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+598,unknown,12/3/19,1316-3,B6-Cohoused,Unknown,1316,umn,Jess,35.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Equiv,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+599,unknown,12/3/19,1316-4,B6-Cohoused,Unknown,1316,umn,Jess,67.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+600,unknown,12/3/19,1316-5,B6-Cohoused,Unknown,1316,umn,Jess,57.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Equiv,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+601,unknown,12/3/19,1316-6,B6-Cohoused,Unknown,1316,umn,Jess,37.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Equiv,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+602,unknown,12/3/19,1316-7,B6-Cohoused,Unknown,1316,umn,Jess,56.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Equiv,Pos,Neg,Neg,Neg,na,Neg,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+603,unknown,11/25/19,1299-4,Petstore-Cohoused,Unknown,1303,umn,Jess,32.5,Neg,Neg,Pos,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+604,unknown,11/25/19,1303-3,B6-Cohoused,Unknown,1303,umn,Jess,49.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Equiv,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+605,unknown,11/25/19,1303-4,B6-Cohoused,Unknown,1303,umn,Jess,38.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+606,unknown,11/25/19,1299-5,Petstore-Cohoused,Unknown,1304,umn,Jess,28,Neg,Neg,Equiv,Pos,Neg,Neg,na,na,Neg,Equiv,Equiv,Pos,Equiv,Neg,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+607,unknown,11/25/19,1304-4,B6-Cohoused,Unknown,1304,umn,Jess,31.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Neg,Neg,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+608,unknown,11/25/19,1299-6,Petstore-Cohoused,Unknown,1305,umn,Jess,19.6,Neg,Neg,Equiv,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+609,unknown,11/25/19,1305-3,B6-Cohoused,Unknown,1305,umn,Jess,27,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+610,unknown,11/25/19,1305-4,B6-Cohoused,Unknown,1305,umn,Jess,27.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Equiv,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+611,unknown,11/25/19,1299-7,Petstore-Cohoused,Unknown,1306,umn,Jess,20.2,Neg,Neg,Pos,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Equiv,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+612,unknown,11/25/19,1306-4,B6-Cohoused,Unknown,1306,umn,Jess,38.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+613,unknown,11/25/19,1299-8,Petstore-Cohoused,Unknown,1307,umn,Jess,23.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Neg,Pos,Equiv,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+614,unknown,11/25/19,1307-3,B6-Cohoused,Unknown,1307,umn,Jess,47.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+615,unknown,11/25/19,1307-4,B6-Cohoused,Unknown,1307,umn,Jess,32.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Neg,Equiv,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+616,unknown,11/25/19,1299-9,Petstore-Cohoused,Unknown,1308,umn,Jess,21.6,Neg,Neg,Equiv,Pos,Neg,Neg,na,na,Pos,Equiv,Neg,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Pos,Pos,na,na,na,Yes
+617,unknown,11/25/19,1308-3,B6-Cohoused,Unknown,1308,umn,Jess,44.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Pos,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+618,unknown,11/25/19,1308-4,B6-Cohoused,Unknown,1308,umn,Jess,24.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Pos,Equiv,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+619,unknown,2/28/20,1398-1,Petstore-Cohoused,Unknown,1390,umn,Jess,55.96,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+620,unknown,2/28/20,1390-1,B6-Cohoused,Unknown,1390,umn,Jess,62.53,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+621,unknown,2/28/20,1390-2,B6-Cohoused,Unknown,1390,umn,Jess,64.72,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+622,unknown,2/28/20,1390-3,B6-Cohoused,Unknown,1390,umn,Jess,61.05,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+623,unknown,2/28/20,1390-4,B6-Cohoused,Unknown,1390,umn,Jess,64.01,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+624,unknown,2/28/20,1390-5,B6-Cohoused,Unknown,1390,umn,Jess,65.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+625,unknown,2/28/20,1398-2,Petstore-Cohoused,Unknown,1391,umn,Jess,53.02,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+626,unknown,2/28/20,1391-1,B6-Cohoused,Unknown,1391,umn,Jess,60.08,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+627,unknown,2/28/20,1391-2,B6-Cohoused,Unknown,1391,umn,Jess,60.15,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+628,unknown,2/28/20,1391-3,B6-Cohoused,Unknown,1391,umn,Jess,55.43,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+629,unknown,2/28/20,1391-4,B6-Cohoused,Unknown,1391,umn,Jess,62.61,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+630,unknown,2/28/20,1391-5,B6-Cohoused,Unknown,1391,umn,Jess,64.28,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+631,unknown,2/28/20,1391-6,B6-Cohoused,Unknown,1391,umn,Jess,68.48,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+632,unknown,6/24/20,1570-1,Petstore-Cohoused,Unknown,1571,umn,Jess,91.63,Neg,Pos,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Pos,Neg,na,Pos,Neg,Neg,Pos,Neg,Neg,na,na,na,Yes
+633,unknown,6/24/20,1571-1,B6-Cohoused,Unknown,1571,umn,Jess,92.14,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+634,unknown,6/24/20,1571-2,B6-Cohoused,Unknown,1571,umn,Jess,89.54,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+635,unknown,6/24/20,1571-3,B6-Cohoused,Unknown,1571,umn,Jess,90.02,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+636,unknown,6/24/20,1571-4,B6-Cohoused,Unknown,1571,umn,Jess,92.31,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+637,unknown,6/24/20,1571-5,B6-Cohoused,Unknown,1571,umn,Jess,91.92,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+638,unknown,6/24/20,1571-6,B6-Cohoused,Unknown,1571,umn,Jess,90.41,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,na,na,na,Yes
+639,unknown,6/24/20,1571-7,B6-Cohoused,Unknown,1571,umn,Jess,89.73,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+640,unknown,6/24/20,1571-8,B6-Cohoused,Unknown,1571,umn,Jess,91.36,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+641,unknown,6/24/20,1570-2,Petstore-Cohoused,Unknown,1572,umn,Jess,85.25,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Neg,Pos,Neg,na,Pos,Neg,Neg,Pos,Neg,Pos,na,na,na,Yes
+642,unknown,6/24/20,1572-1,B6-Cohoused,Unknown,1572,umn,Jess,96.87,Neg,Pos,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,na,na,na,Yes
+643,unknown,6/24/20,1572-2,B6-Cohoused,Unknown,1572,umn,Jess,97.6,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+644,unknown,6/24/20,1572-3,B6-Cohoused,Unknown,1572,umn,Jess,96.01,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,na,na,na,Yes
+645,unknown,6/24/20,1572-4,B6-Cohoused,Unknown,1572,umn,Jess,95.19,Neg,Pos,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+646,unknown,6/24/20,1572-5,B6-Cohoused,Unknown,1572,umn,Jess,95.81,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,na,na,na,Yes
+647,unknown,6/24/20,1572-6,B6-Cohoused,Unknown,1572,umn,Jess,96.04,Neg,Pos,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,na,na,na,Yes
+648,unknown,6/24/20,1572-7,B6-Cohoused,Unknown,1572,umn,Jess,97.72,Neg,Pos,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+649,unknown,6/24/20,1572-8,B6-Cohoused,Unknown,1572,umn,Jess,89.42,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+650,unknown,1/24/19,1028-5,Petstore-Cohoused,Unknown,1022,umn,Jess,62.3,Neg,Neg,Equiv,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+651,unknown,1/18/19,1022-2,B6-Cohoused,Unknown,1022,umn,Jess,57.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+652,unknown,1/18/19,1022-3,B6-Cohoused,Unknown,1022,umn,Jess,51.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+653,unknown,1/18/19,1022-4,B6-Cohoused,Unknown,1022,umn,Jess,70.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+654,unknown,10/16/20,1711-2,Petstore-Cohoused,Unknown,1714,umn,Jess,60.61,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+655,unknown,10/16/20,1714-1,B6-Cohoused,Unknown,1714,umn,Jess,66.86,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+656,unknown,10/16/20,1714-2,B6-Cohoused,Unknown,1714,umn,Jess,67.48,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+657,unknown,10/16/20,1714-3,B6-Cohoused,Unknown,1714,umn,Jess,78.32,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+658,unknown,10/16/20,1714-4,B6-Cohoused,Unknown,1714,umn,Jess,65.88,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+659,unknown,10/16/20,1714-5,B6-Cohoused,Unknown,1714,umn,Jess,58.51,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+660,unknown,10/16/20,1714-6,B6-Cohoused,Unknown,1714,umn,Jess,67.28,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+661,unknown,10/16/20,1714-7,B6-Cohoused,Unknown,1714,umn,Jess,67.49,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+662,unknown,10/16/20,1714-8,B6-Cohoused,Unknown,1714,umn,Jess,65.16,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+663,unknown,10/16/20,1711-3,Petstore-Cohoused,Unknown,1715,umn,Jess,56.22,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Pos,Neg,Neg,na,na,na,No
+664,unknown,10/16/20,1715-1,B6-Cohoused,Unknown,1715,umn,Jess,78.21,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Pos,Neg,Neg,na,na,na,No
+665,unknown,10/16/20,1715-2,B6-Cohoused,Unknown,1715,umn,Jess,71.85,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Pos,Neg,Neg,na,na,na,No
+666,unknown,10/16/20,1715-3,B6-Cohoused,Unknown,1715,umn,Jess,76.7,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Pos,Neg,Neg,na,na,na,No
+667,unknown,10/16/20,1715-4,B6-Cohoused,Unknown,1715,umn,Jess,78.08,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Pos,Neg,Neg,na,na,na,No
+668,unknown,10/16/20,1715-5,B6-Cohoused,Unknown,1715,umn,Jess,69.4,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Pos,Neg,Neg,na,na,na,No
+669,unknown,10/16/20,1715-6,B6-Cohoused,Unknown,1715,umn,Jess,75.19,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Pos,Neg,Neg,na,na,na,No
+670,unknown,10/16/20,1715-7,B6-Cohoused,Unknown,1715,umn,Jess,76.51,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Pos,Neg,Neg,na,na,na,No
+671,unknown,10/16/20,1711-4,Petstore-Cohoused,Unknown,1716,umn,Jess,53.24,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Pos,not tested,Neg,Pos,Neg,Neg,na,na,na,No
+672,unknown,10/16/20,1716-1,B6-Cohoused,Unknown,1716,umn,Jess,64.42,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+673,unknown,10/16/20,1716-2,B6-Cohoused,Unknown,1716,umn,Jess,69.61,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+674,unknown,10/16/20,1716-3,B6-Cohoused,Unknown,1716,umn,Jess,67.23,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+675,unknown,10/16/20,1716-4,B6-Cohoused,Unknown,1716,umn,Jess,72.24,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+676,unknown,10/16/20,1716-5,B6-Cohoused,Unknown,1716,umn,Jess,70.49,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+677,unknown,10/16/20,1716-6,B6-Cohoused,Unknown,1716,umn,Jess,70.55,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+678,unknown,10/16/20,1716-7,B6-Cohoused,Unknown,1716,umn,Jess,67.44,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+679,unknown,12/3/20,1767-9,Petstore-Cohoused,Unknown,1797,umn,Jess,31.93,Neg,Neg,Pos,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Pos,Neg,Pos,na,na,na,No
+680,unknown,12/3/20,1797-1,B6-Cohoused,Unknown,1797,umn,Jess,23.75,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+681,unknown,12/3/20,1797-2,B6-Cohoused,Unknown,1797,umn,Jess,34.29,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+682,unknown,12/3/20,1797-3,B6-Cohoused,Unknown,1797,umn,Jess,47.75,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+683,unknown,1/4/21,1828-4,Petstore-Cohoused,Unknown,1798,umn,Jess,36.38,Neg,Neg,Neg,Neg,Neg,Pos,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+684,unknown,12/3/20,1798-1,B6-Cohoused,Unknown,1798,umn,Jess,54.36,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+685,unknown,12/3/20,1798-2,B6-Cohoused,Unknown,1798,umn,Jess,52.97,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Pos,Neg,na,na,na,No
+686,unknown,12/3/20,1798-3,B6-Cohoused,Unknown,1798,umn,Jess,52.03,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+687,unknown,12/3/20,1798-4,B6-Cohoused,Unknown,1798,umn,Jess,52.98,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+688,unknown,12/3/20,1798-5,B6-Cohoused,Unknown,1798,umn,Jess,51.71,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Pos,na,na,na,No
+689,unknown,12/3/20,1798-6,B6-Cohoused,Unknown,1798,umn,Jess,49.78,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Pos,na,na,na,No
+690,unknown,12/3/20,1798-7,B6-Cohoused,Unknown,1798,umn,Jess,46.88,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+691,unknown,12/3/20,1798-8,B6-Cohoused,Unknown,1798,umn,Jess,47.98,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+692,unknown,12/3/20,1767-12,Petstore-Cohoused,Unknown,1800,umn,Jess,23.35,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Pos,na,na,na,No
+693,unknown,12/3/20,1800-1,B6-Cohoused,Unknown,1800,umn,Jess,43.26,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+694,unknown,12/3/20,1800-2,B6-Cohoused,Unknown,1800,umn,Jess,41.41,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+695,unknown,12/3/20,1800-3,B6-Cohoused,Unknown,1800,umn,Jess,36.49,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+696,unknown,12/3/20,1800-4,B6-Cohoused,Unknown,1800,umn,Jess,42.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+697,unknown,12/3/20,1800-5,B6-Cohoused,Unknown,1800,umn,Jess,45.94,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+698,unknown,12/3/20,1800-6,B6-Cohoused,Unknown,1800,umn,Jess,45.18,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+699,unknown,12/3/20,1800-7,B6-Cohoused,Unknown,1800,umn,Jess,44.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+700,unknown,12/3/20,1800-8,B6-Cohoused,Unknown,1800,umn,Jess,45.06,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+701,unknown,2/3/21,1834-1,Petstore-Mankato-Cohoused,Mankato,1845,umn,Jess,33.2,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+702,unknown,2/3/21,1845-1,B6-Cohoused,Mankato,1845,umn,Jess,53.1,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+703,unknown,2/3/21,1845-2,B6-Cohoused,Mankato,1845,umn,Jess,47.7,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Neg,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+704,unknown,2/3/21,1845-3,B6-Cohoused,Mankato,1845,umn,Jess,47.3,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+705,unknown,2/3/21,1845-4,B6-Cohoused,Mankato,1845,umn,Jess,44.7,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+706,unknown,2/3/21,1845-5,B6-Cohoused,Mankato,1845,umn,Jess,42.3,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+707,unknown,2/3/21,1845-6,B6-Cohoused,Mankato,1845,umn,Jess,60.5,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+708,unknown,2/3/21,1845-7,B6-Cohoused,Mankato,1845,umn,Jess,46.6,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+709,unknown,2/3/21,1845-8,B6-Cohoused,Mankato,1845,umn,Jess,50.2,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+710,unknown,2/3/21,1834-2,Petstore-Mankato-Cohoused,Mankato,1846,umn,Jess,81.6,Neg,Pos,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+711,unknown,2/3/21,1846-1,B6-Cohoused,Mankato,1846,umn,Jess,61.5,Neg,Neg,Neg,Neg,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+712,unknown,2/3/21,1846-2,B6-Cohoused,Mankato,1846,umn,Jess,62.8,Neg,Neg,Neg,Neg,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+713,unknown,2/3/21,1846-3,B6-Cohoused,Mankato,1846,umn,Jess,51.5,Neg,Neg,Neg,Neg,Neg,Pos,na,na,Neg,Pos,Pos,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+714,unknown,2/3/21,1846-4,B6-Cohoused,Mankato,1846,umn,Jess,51.6,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+715,unknown,2/3/21,1846-5,B6-Cohoused,Mankato,1846,umn,Jess,60,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+716,unknown,2/3/21,1846-6,B6-Cohoused,Mankato,1846,umn,Jess,63.4,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+717,unknown,2/3/21,1846-7,B6-Cohoused,Mankato,1846,umn,Jess,57.4,Neg,Neg,Neg,Neg,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+718,unknown,2/3/21,1846-8,B6-Cohoused,Mankato,1846,umn,Jess,49,Neg,Neg,Neg,Neg,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+719,unknown,3/3/21,1869-7 ,Petstore-Petco-Cohoused,Petco,1876,umn,Jess,42.65,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Pos,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+720,unknown,3/3/21,1876-1 ,B6-Cohoused,Petco,1876,umn,Jess,47.14,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+721,unknown,3/3/21,1876-2 ,B6-Cohoused,Petco,1876,umn,Jess,50.09,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+722,unknown,3/3/21,1876-3 ,B6-Cohoused,Petco,1876,umn,Jess,50.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+723,unknown,3/3/21,1876-4 ,B6-Cohoused,Petco,1876,umn,Jess,45.83,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+724,unknown,3/3/21,1876-5 ,B6-Cohoused,Petco,1876,umn,Jess,49.51,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+725,unknown,3/3/21,1876-6 ,B6-Cohoused,Petco,1876,umn,Jess,49.04,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+726,unknown,3/3/21,1876-7 ,B6-Cohoused,Petco,1876,umn,Jess,52.81,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+727,unknown,3/3/21,1876-8 ,B6-Cohoused,Petco,1876,umn,Jess,53.67,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+728,unknown,3/3/21,1869-8 ,Petstore-Petco-Cohoused,Petco,1877,umn,Jess,34.02,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Pos,na,na,na,No
+729,unknown,3/3/21,1877-1 ,B6-Cohoused,Petco,1877,umn,Jess,45.61,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+730,unknown,3/3/21,1877-2 ,B6-Cohoused,Petco,1877,umn,Jess,50.63,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+731,unknown,3/3/21,1877-3 ,B6-Cohoused,Petco,1877,umn,Jess,57.12,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+732,unknown,3/3/21,1877-4 ,B6-Cohoused,Petco,1877,umn,Jess,49.41,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+733,unknown,3/3/21,1877-5 ,B6-Cohoused,Petco,1877,umn,Jess,46.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+734,unknown,3/3/21,1877-6 ,B6-Cohoused,Petco,1877,umn,Jess,49.04,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+735,unknown,3/3/21,1877-7 ,B6-Cohoused,Petco,1877,umn,Jess,51.82,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+736,unknown,3/3/21,1877-8 ,B6-Cohoused,Petco,1877,umn,Jess,69.33,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+737,unknown,3/3/21,1869-9 ,Petstore-Petco-Cohoused,Petco,1878,umn,Jess,30.84,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+738,unknown,3/3/21,1878-1 ,B6-Cohoused,Petco,1878,umn,Jess,36.62,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+739,unknown,3/3/21,1878-2 ,B6-Cohoused,Petco,1878,umn,Jess,54.63,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+740,unknown,3/3/21,1878-3 ,B6-Cohoused,Petco,1878,umn,Jess,49.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+741,unknown,3/3/21,1878-4 ,B6-Cohoused,Petco,1878,umn,Jess,54.82,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+742,unknown,3/3/21,1878-5 ,B6-Cohoused,Petco,1878,umn,Jess,53.17,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+743,unknown,3/3/21,1878-6 ,B6-Cohoused,Petco,1878,umn,Jess,49.25,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+744,unknown,3/3/21,1878-7 ,B6-Cohoused,Petco,1878,umn,Jess,51.66,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+745,unknown,3/3/21,1878-8 ,B6-Cohoused,Petco,1878,umn,Jess,54.53,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+746,unknown,3/16/21,1916-1 ,B6-Fomite,Unknown,1916,umn,Jess,61.45,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Pos,Neg,na,na,na,No
+747,unknown,3/16/21,1916-2 ,B6-Fomite,Unknown,1916,umn,Jess,58.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+748,unknown,3/16/21,1916-3 ,B6-Fomite,Unknown,1916,umn,Jess,59.69,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+749,unknown,3/16/21,1917-1 ,B6-Fomite,Unknown,1917,umn,Jess,61.43,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+750,unknown,3/16/21,1917-2 ,B6-Fomite,Unknown,1917,umn,Jess,63.87,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+751,unknown,3/16/21,1917-3 ,B6-Fomite,Unknown,1917,umn,Jess,64.83,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+752,unknown,3/16/21,1917-4 ,B6-Fomite,Unknown,1917,umn,Jess,60.55,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+753,unknown,3/16/21,1918-1 ,B6-Fomite,Unknown,1918,umn,Jess,69.45,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+754,unknown,3/16/21,1918-2 ,B6-Fomite,Unknown,1918,umn,Jess,70.07,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+755,unknown,3/16/21,1918-3 ,B6-Fomite,Unknown,1918,umn,Jess,65.26,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+756,unknown,3/16/21,1918-4 ,B6-Fomite,Unknown,1918,umn,Jess,70.33,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Equiv,na,na,na,No
+757,unknown,3/16/21,1919-1 ,B6-Fomite,Unknown,1919,umn,Jess,70.76,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+758,unknown,3/16/21,1919-2 ,B6-Fomite,Unknown,1919,umn,Jess,67.81,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+759,unknown,3/16/21,1919-3 ,B6-Fomite,Unknown,1919,umn,Jess,67.27,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+760,unknown,3/16/21,1919-4 ,B6-Fomite,Unknown,1919,umn,Jess,74.54,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+761,unknown,3/12/21,1898-6,Petstore-Petco-Cohoused,Petco,1905,umn,Jess,31.36,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+762,unknown,3/12/21,1905-1,Balb/c-Cohoused,Petco,1905,umn,Jess,60.32,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+763,unknown,3/12/21,1905-2,Balb/c-Cohoused,Petco,1905,umn,Jess,62.38,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+764,unknown,3/12/21,1905-3,Balb/c-Cohoused,Petco,1905,umn,Jess,60.14,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Equiv,Neg,na,na,na,No
+765,unknown,3/12/21,1898-7,Petstore-Petco-Cohoused,Petco,1906,umn,Jess,34.35,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+766,unknown,3/12/21,1906-1,Balb/c-Cohoused,Petco,1906,umn,Jess,59.79,Neg,Neg,Neg,Pos,Neg,Equiv,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+767,unknown,3/12/21,1906-2,Balb/c-Cohoused,Petco,1906,umn,Jess,64.9,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+768,unknown,3/12/21,1906-3,Balb/c-Cohoused,Petco,1906,umn,Jess,59.5,Neg,Neg,Neg,Pos,Neg,Equiv,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+769,unknown,3/12/21,1906-4,Balb/c-Cohoused,Petco,1906,umn,Jess,63.14,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+770,unknown,3/12/21,1898-8,Petstore-Petco-Cohoused,Petco,1907,umn,Jess,34.25,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Neg,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+771,unknown,3/12/21,1907-1,Balb/c-Cohoused,Petco,1907,umn,Jess,59.57,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Neg,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+772,unknown,3/12/21,1907-2,Balb/c-Cohoused,Petco,1907,umn,Jess,59.9,Neg,Neg,Neg,Pos,Neg,Equiv,na,na,Neg,Pos,Neg,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+773,unknown,3/12/21,1907-3,Balb/c-Cohoused,Petco,1907,umn,Jess,58.41,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Pos,Neg,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+774,unknown,3/12/21,1907-4,Balb/c-Cohoused,Petco,1907,umn,Jess,60.45,Neg,Neg,Neg,Pos,Neg,Equiv,na,na,Neg,Pos,Neg,Neg,not tested,not tested,not tested,na,Neg,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+775,unknown,3/12/21,1898-9,Petstore-Petco-Cohoused,Petco,1908,umn,Jess,37.36,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+776,unknown,3/12/21,1908-1,Balb/c-Cohoused,Petco,1908,umn,Jess,59.04,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+777,unknown,3/12/21,1908-2,Balb/c-Cohoused,Petco,1908,umn,Jess,63.43,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+778,unknown,3/12/21,1908-3,Balb/c-Cohoused,Petco,1908,umn,Jess,61.66,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+779,unknown,3/12/21,1908-4,Balb/c-Cohoused,Petco,1908,umn,Jess,68.31,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,not tested,not tested,not tested,na,Pos,not tested,Neg,Neg,Neg,Neg,na,na,na,No
+780,unknown,na,361-1,Balb/c-Fomite,Unknown,361,umn,Jess,39.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,No
+781,unknown,na,361-2,Balb/c-Fomite,Unknown,361,umn,Jess,30.2,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Pos,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,No
+782,unknown,na,361-3,Balb/c-Fomite,Unknown,361,umn,Jess,46.4,Neg,Neg,Neg,Neg,Neg,Pos,na,na,Neg,Neg,Neg,Neg,Neg,Pos,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,No
+783,unknown,na,361-4,Balb/c-Fomite,Unknown,361,umn,Jess,36.2,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Pos,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,No
+784,unknown,na,361-5,Balb/c-Fomite,Unknown,361,umn,Jess,32.2,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,No
+785,unknown,na,362-1,Balb/c-Fomite,Unknown,362,umn,Jess,56.5,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,No
+786,unknown,na,362-2,Balb/c-Fomite,Unknown,362,umn,Jess,49.5,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Neg,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,No
+787,unknown,na,362-3,Balb/c-Fomite,Unknown,362,umn,Jess,46.3,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,No
+788,unknown,na,362-4,Balb/c-Fomite,Unknown,362,umn,Jess,60.8,Neg,Pos,Neg,Neg,Neg,Pos,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,No
+789,unknown,na,362-5,Balb/c-Fomite,Unknown,362,umn,Jess,41.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,No
+790,unknown,11/19/18,962-6,Petstore-Cohoused,Unknown,962,umn,Jess,90.1,Equiv,Pos,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Pos,Pos,Pos,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+791,unknown,11/19/18,968-1,Balb/c-Cohoused,Unknown,962,umn,Jess,45.4,Neg,Pos,Neg,Equiv,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Equiv,Pos,Pos,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+792,unknown,11/19/18,968-2,Balb/c-Cohoused,Unknown,962,umn,Jess,30.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Equiv,Pos,Pos,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+793,unknown,11/19/18,968-3,Balb/c-Cohoused,Unknown,962,umn,Jess,31.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Equiv,Pos,Pos,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+794,unknown,11/19/18,968-4,Balb/c-Cohoused,Unknown,962,umn,Jess,40.1,Neg,Pos,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Neg,Pos,Pos,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+795,unknown,11/19/18,962-7,Petstore-Cohoused,Unknown,969,umn,Jess,88.4,Equiv,Pos,Neg,Equiv,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Equiv,Pos,Pos,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+796,unknown,11/19/18,969-1,Balb/c-Cohoused,Unknown,969,umn,Jess,45,Neg,Pos,Neg,Equiv,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Pos,Neg,Neg,na,Equiv,Equiv,Neg,Neg,Neg,Equiv,na,na,na,Yes
+797,unknown,11/19/18,969-2,Balb/c-Cohoused,Unknown,969,umn,Jess,34.4,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Equiv,Equiv,Neg,na,Equiv,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+798,unknown,11/19/18,969-3,Balb/c-Cohoused,Unknown,969,umn,Jess,32.9,Neg,Pos,Neg,Equiv,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Equiv,Equiv,Neg,na,Neg,Equiv,Neg,Neg,Neg,Equiv,na,na,na,Yes
+799,unknown,11/19/18,969-4,Balb/c-Cohoused,Unknown,969,umn,Jess,31.8,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Equiv,Equiv,Neg,na,Neg,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+800,unknown,11/19/18,962-8,Petstore-Cohoused,Unknown,970,umn,Jess,92.9,Neg,Pos,Neg,Neg,Neg,Neg,na,na,Neg,Equiv,Neg,Pos,Equiv,Pos,Pos,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+801,unknown,11/19/18,970-1,Balb/c-Cohoused,Unknown,970,umn,Jess,33.7,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Equiv,Pos,Pos,na,Neg,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+802,unknown,11/19/18,970-2,Balb/c-Cohoused,Unknown,970,umn,Jess,32.2,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Pos,Pos,Pos,na,Neg,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+803,unknown,11/19/18,970-3,Balb/c-Cohoused,Unknown,970,umn,Jess,34.2,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Equiv,Pos,Neg,na,Neg,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+804,unknown,11/19/18,970-4,Balb/c-Cohoused,Unknown,970,umn,Jess,38.5,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Pos,Pos,Neg,na,Equiv,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+805,unknown,11/19/18,962-9,Petstore-Cohoused,Unknown,971,umn,Jess,82.5,Equiv,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Pos,Pos,Pos,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+806,unknown,11/19/18,971-1,Balb/c-Cohoused,Unknown,971,umn,Jess,26.4,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+807,unknown,11/19/18,971-2,Balb/c-Cohoused,Unknown,971,umn,Jess,26.2,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+808,unknown,11/19/18,971-4,Balb/c-Cohoused,Unknown,971,umn,Jess,33.1,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+809,unknown,11/19/18,972-1,Balb/c-Fomite,Unknown,972,umn,Jess,56.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Equiv,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,No
+810,unknown,11/19/18,972-2,Balb/c-Fomite,Unknown,972,umn,Jess,52.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,No
+811,unknown,11/19/18,972-3,Balb/c-Fomite,Unknown,972,umn,Jess,55.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,No
+812,unknown,11/19/18,973-1,Balb/c-Fomite,Unknown,973,umn,Jess,44.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Equiv,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,No
+813,unknown,11/19/18,973-2,Balb/c-Fomite,Unknown,973,umn,Jess,48.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Equiv,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,No
+814,unknown,11/19/18,973-3,Balb/c-Fomite,Unknown,973,umn,Jess,66.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,No
+815,unknown,3/21/19,1083-3,Petstore-Cohoused,Unknown,1084,umn,Jess,16.8,Neg,Neg,Equiv,Pos,Neg,Neg,na,na,Neg,Equiv,Neg,Pos,Equiv,Pos,Pos,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+816,unknown,3/21/19,1084-1,Balb/c-Cohoused,Unknown,1084,umn,Jess,15,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Equiv,Equiv,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+817,unknown,3/21/19,1084-2,Balb/c-Cohoused,Unknown,1084,umn,Jess,15,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Equiv,Equiv,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+818,unknown,3/21/19,1084-3,Balb/c-Cohoused,Unknown,1084,umn,Jess,18.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Equiv,Equiv,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+819,unknown,3/21/19,1084-4,Balb/c-Cohoused,Unknown,1084,umn,Jess,14.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Neg,Equiv,Neg,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+820,unknown,3/21/19,1083-4,Petstore-Cohoused,Unknown,1085,umn,Jess,19.6,Neg,Neg,Equiv,Pos,Neg,Neg,na,na,Neg,Equiv,Equiv,Pos,Equiv,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Pos,na,na,na,Yes
+821,unknown,3/21/19,1085-1,Balb/c-Cohoused,Unknown,1085,umn,Jess,16.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+822,unknown,3/21/19,1085-2,Balb/c-Cohoused,Unknown,1085,umn,Jess,14.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+823,unknown,3/21/19,1085-3,Balb/c-Cohoused,Unknown,1085,umn,Jess,17.8,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+824,unknown,3/21/19,1085-4,Balb/c-Cohoused,Unknown,1085,umn,Jess,13.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Equiv,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+825,unknown,3/21/19,1083-5,Petstore-Cohoused,Unknown,1086,umn,Jess,19.5,Neg,Neg,Pos,Neg,Neg,Neg,na,na,Neg,Equiv,Pos,Pos,Pos,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+826,unknown,3/21/19,1086-1,Balb/c-Cohoused,Unknown,1086,umn,Jess,16.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+827,unknown,3/21/19,1086-2,Balb/c-Cohoused,Unknown,1086,umn,Jess,18.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Equiv,Neg,Pos,Equiv,Neg,na,Equiv,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+828,unknown,3/21/19,1086-3,Balb/c-Cohoused,Unknown,1086,umn,Jess,20.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Equiv,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+829,unknown,3/21/19,1086-4,Balb/c-Cohoused,Unknown,1086,umn,Jess,24.2,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Equiv,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+830,unknown,3/21/19,1083-6,Petstore-Cohoused,Unknown,1087,umn,Jess,9.31,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Equiv,Pos,Pos,na,Neg,Equiv,Neg,Neg,Neg,Pos,na,na,na,Yes
+831,unknown,3/21/19,1087-1,Balb/c-Cohoused,Unknown,1087,umn,Jess,16.7,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Neg,Neg,Equiv,Equiv,Pos,Pos,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+832,unknown,3/21/19,1087-2,Balb/c-Cohoused,Unknown,1087,umn,Jess,19.9,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Neg,Neg,Pos,Equiv,Equiv,Pos,na,Neg,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+833,unknown,3/21/19,1087-3,Balb/c-Cohoused,Unknown,1087,umn,Jess,18.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Neg,Equiv,Neg,Equiv,Pos,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+834,unknown,3/21/19,1087-4,Balb/c-Cohoused,Unknown,1087,umn,Jess,19.5,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Neg,Neg,Equiv,Equiv,Pos,Pos,na,Neg,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+835,unknown,3/21/19,1083-7,Petstore-Cohoused,Unknown,1088,umn,Jess,12.7,Neg,Neg,Equiv,Neg,Neg,Neg,na,na,Neg,Equiv,Pos,Pos,Equiv,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Equiv,na,na,na,Yes
+836,unknown,3/21/19,1088-1,Balb/c-Cohoused,Unknown,1088,umn,Jess,13.9,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+837,unknown,3/21/19,1088-2,Balb/c-Cohoused,Unknown,1088,umn,Jess,18,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+838,unknown,3/21/19,1088-3,Balb/c-Cohoused,Unknown,1088,umn,Jess,15,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+839,unknown,3/21/19,1088-4,Balb/c-Cohoused,Unknown,1088,umn,Jess,13.4,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+840,unknown,8/29/19,1225-2,Petstore-Cohoused,Unknown,1226,umn,Jess,9.67,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Equiv,Pos,Pos,Pos,Neg,na,Pos,Neg,Neg,Neg,Neg,Pos,na,na,na,Yes
+841,unknown,9/12/19,1229-1,Petstore-Cohoused,Unknown,1226,umn,Jess,31.6,Pos,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+842,unknown,8/29/19,1226-1,Balb/c-Cohoused,Unknown,1226,umn,Jess,33.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+843,unknown,8/29/19,1226-2,Balb/c-Cohoused,Unknown,1226,umn,Jess,32.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+844,unknown,8/29/19,1226-3,Balb/c-Cohoused,Unknown,1226,umn,Jess,21.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+845,unknown,8/29/19,1226-4,Balb/c-Cohoused,Unknown,1226,umn,Jess,18.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Equiv,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+846,unknown,8/29/19,1226-5,Balb/c-Cohoused,Unknown,1226,umn,Jess,24,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Equiv,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+847,unknown,8/29/19,1226-6,Balb/c-Cohoused,Unknown,1226,umn,Jess,30.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Equiv,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+848,unknown,8/29/19,1226-7,Balb/c-Cohoused,Unknown,1226,umn,Jess,20.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Equiv,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+849,unknown,8/29/19,1225-4,Petstore-Cohoused,Unknown,1227,umn,Jess,20.5,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Equiv,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+850,unknown,9/12/19,1229-2,Petstore-Cohoused,Unknown,1227,umn,Jess,76.3,Neg,Pos,Neg,Pos,Pos,Neg,na,na,Neg,Equiv,Pos,Neg,Pos,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+851,unknown,8/29/19,1227-1,Balb/c-Cohoused,Unknown,1227,umn,Jess,26.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Equiv,Equiv,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+852,unknown,8/29/19,1227-2,Balb/c-Cohoused,Unknown,1227,umn,Jess,41.8,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Equiv,Pos,Neg,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+853,unknown,8/29/19,1227-3,Balb/c-Cohoused,Unknown,1227,umn,Jess,36.4,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Equiv,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+854,unknown,8/29/19,1227-4,Balb/c-Cohoused,Unknown,1227,umn,Jess,38.6,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+855,unknown,8/29/19,1227-5,Balb/c-Cohoused,Unknown,1227,umn,Jess,34,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Equiv,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+856,unknown,8/29/19,1227-6,Balb/c-Cohoused,Unknown,1227,umn,Jess,17.7,Neg,Neg,Neg,Neg,Neg,Pos,na,na,Neg,Pos,Equiv,Pos,Equiv,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+857,unknown,8/29/19,1227-7,Balb/c-Cohoused,Unknown,1227,umn,Jess,25.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Pos,Equiv,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+858,unknown,9/12/19,1229-3,Petstore-Cohoused,Unknown,1228,umn,Jess,84.3,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Pos,Equiv,Pos,Neg,na,Pos,Neg,Neg,Pos,Neg,Pos,na,na,na,Yes
+859,unknown,8/29/19,1228-1,Balb/c-Cohoused,Unknown,1228,umn,Jess,26.9,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+860,unknown,8/29/19,1228-2,Balb/c-Cohoused,Unknown,1228,umn,Jess,26.4,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+861,unknown,8/29/19,1228-3,Balb/c-Cohoused,Unknown,1228,umn,Jess,26.7,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+862,unknown,8/29/19,1228-4,Balb/c-Cohoused,Unknown,1228,umn,Jess,28.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Pos,Equiv,Equiv,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+863,unknown,10/10/19,1261-1,Petstore-Cohoused,Unknown,1262,umn,Jess,47,Neg,Neg,Neg,Pos,Pos,Neg,na,na,Neg,Equiv,Pos,Neg,Equiv,Neg,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+864,unknown,10/10/19,1262-1,Balb/c-Cohoused,Unknown,1262,umn,Jess,17.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+865,unknown,10/10/19,1262-2,Balb/c-Cohoused,Unknown,1262,umn,Jess,26.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+866,unknown,10/10/19,1262-3,Balb/c-Cohoused,Unknown,1262,umn,Jess,22.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+867,unknown,10/10/19,1262-4,Balb/c-Cohoused,Unknown,1262,umn,Jess,12.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+868,unknown,10/10/19,1262-5,Balb/c-Cohoused,Unknown,1262,umn,Jess,17.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Equiv,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+869,unknown,10/10/19,1262-6,Balb/c-Cohoused,Unknown,1262,umn,Jess,20.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+870,unknown,10/10/19,1262-7,Balb/c-Cohoused,Unknown,1262,umn,Jess,18.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+871,unknown,10/10/19,1262-8,Balb/c-Cohoused,Unknown,1262,umn,Jess,25.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+872,unknown,10/10/19,1261-2,Petstore-Cohoused,Unknown,1263,umn,Jess,19.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Equiv,Pos,Equiv,Pos,Equiv,Neg,na,Equiv,Equiv,Neg,Neg,Neg,Pos,na,na,na,Yes
+873,unknown,10/10/19,1263-2,Balb/c-Cohoused,Unknown,1263,umn,Jess,3.99,Neg,Neg,Neg,Equiv,Pos,Neg,na,na,Neg,Pos,Pos,Pos,Equiv,Equiv,Neg,na,Pos,Equiv,Neg,Neg,Neg,Pos,na,na,na,Yes
+874,unknown,10/10/19,1263-3,Balb/c-Cohoused,Unknown,1263,umn,Jess,47.2,Neg,Neg,Neg,Equiv,Pos,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+875,unknown,10/10/19,1261-3,Petstore-Cohoused,Unknown,1264,umn,Jess,21.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Equiv,Pos,na,na,na,Yes
+876,unknown,10/10/19,1264-1,Balb/c-Cohoused,Unknown,1264,umn,Jess,16.2,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Equiv,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+877,unknown,10/10/19,1264-2,Balb/c-Cohoused,Unknown,1264,umn,Jess,25.2,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Equiv,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+878,unknown,10/10/19,1264-3,Balb/c-Cohoused,Unknown,1264,umn,Jess,8.61,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+879,unknown,10/10/19,1264-4,Balb/c-Cohoused,Unknown,1264,umn,Jess,11.4,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,Neg,Pos,Pos,Pos,Pos,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+880,unknown,10/10/19,1261-4,Petstore-Cohoused,Unknown,1265,umn,Jess,59.2,Neg,Pos,Equiv,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+881,unknown,10/10/19,1265-1,Balb/c-Cohoused,Unknown,1265,umn,Jess,24.7,Neg,Pos,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Equiv,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Pos,na,na,na,Yes
+882,unknown,10/10/19,1265-2,Balb/c-Cohoused,Unknown,1265,umn,Jess,21.3,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+883,unknown,10/10/19,1265-3,Balb/c-Cohoused,Unknown,1265,umn,Jess,20.6,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Equiv,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+884,unknown,10/10/19,1265-4,Balb/c-Cohoused,Unknown,1265,umn,Jess,19.4,Neg,Neg,Neg,Neg,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+885,unknown,na,237-1,B6-Fomite,Unknown,237,umn,Jess,21.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+886,unknown,na,237-2,B6-Fomite,Unknown,237,umn,Jess,37.5,Pos,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+887,unknown,na,237-3,B6-Fomite,Unknown,237,umn,Jess,20.6,Pos,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+888,unknown,na,237-4,B6-Fomite,Unknown,237,umn,Jess,39.3,Pos,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+889,unknown,na,237-5,B6-Fomite,Unknown,237,umn,Jess,18,Pos,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+890,unknown,na,238-1,B6-Fomite,Unknown,238,umn,Jess,23.1,Pos,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+891,unknown,na,238-2,B6-Fomite,Unknown,238,umn,Jess,47.9,Pos,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+892,unknown,na,238-3,B6-Fomite,Unknown,238,umn,Jess,26.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+893,unknown,na,238-4,B6-Fomite,Unknown,238,umn,Jess,47.1,Pos,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+894,unknown,na,238-5,B6-Fomite,Unknown,238,umn,Jess,56.1,Pos,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+895,unknown,na,276-1,B6-Fomite,Unknown,276,umn,Jess,84.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+896,unknown,na,276-2,B6-Fomite,Unknown,276,umn,Jess,79.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+897,unknown,na,276-3,B6-Fomite,Unknown,276,umn,Jess,69.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+898,unknown,na,276-4,B6-Fomite,Unknown,276,umn,Jess,64.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Pos,Pos,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+899,unknown,na,344-1,B6-Fomite,Unknown,344,umn,Jess,48.7,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+900,unknown,na,344-2,B6-Fomite,Unknown,344,umn,Jess,66.9,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+901,unknown,na,344-3,B6-Fomite,Unknown,344,umn,Jess,80.5,Neg,Neg,Neg,Pos,Neg,Pos,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+902,unknown,na,345-1,B6-Fomite,Unknown,345,umn,Jess,45.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+903,unknown,na,345-2,B6-Fomite,Unknown,345,umn,Jess,43.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+904,unknown,na,346-1,B6-Fomite,Unknown,346,umn,Jess,27.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+905,unknown,na,346-2,B6-Fomite,Unknown,346,umn,Jess,15.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+906,unknown,na,346-3,B6-Fomite,Unknown,346,umn,Jess,30.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+907,unknown,na,346-4,B6-Fomite,Unknown,346,umn,Jess,25.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+908,unknown,na,346-5,B6-Fomite,Unknown,346,umn,Jess,21.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+909,unknown,na,347-1,B6-Fomite,Unknown,347,umn,Jess,12.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+910,unknown,na,347-2,B6-Fomite,Unknown,347,umn,Jess,33,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+911,unknown,na,347-3,B6-Fomite,Unknown,347,umn,Jess,28.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+912,unknown,na,347-4,B6-Fomite,Unknown,347,umn,Jess,15.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+913,unknown,na,347-5,B6-Fomite,Unknown,347,umn,Jess,19.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+914,unknown,na,348-1,B6-Fomite,Unknown,348,umn,Jess,24.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+915,unknown,na,348-2,B6-Fomite,Unknown,348,umn,Jess,25,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+916,unknown,na,348-3,B6-Fomite,Unknown,348,umn,Jess,29.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Neg,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+917,unknown,na,405-3,B6-Fomite,Unknown,405,umn,Jess,23.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+918,unknown,na,405-4,B6-Fomite,Unknown,405,umn,Jess,35.2,Pos,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+919,unknown,na,405-5,B6-Fomite,Unknown,405,umn,Jess,35.7,Pos,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+920,unknown,na,405-7,B6-Fomite,Unknown,405,umn,Jess,41.9,Pos,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+921,unknown,na,405-8,B6-Fomite,Unknown,405,umn,Jess,34.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+922,unknown,na,407-1,B6-Fomite,Unknown,407,umn,Jess,81.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+923,unknown,na,407-3,B6-Fomite,Unknown,407,umn,Jess,62.7,Neg,Pos,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+924,unknown,na,407-4,B6-Fomite,Unknown,407,umn,Jess,71.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+925,unknown,na,558-1,B6-Fomite,Unknown,558,umn,Jess,47.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+926,unknown,na,558-2,B6-Fomite,Unknown,558,umn,Jess,41.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+927,unknown,na,558-3,B6-Fomite,Unknown,558,umn,Jess,57.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+928,unknown,na,558-4,B6-Fomite,Unknown,558,umn,Jess,50.3,Pos,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+929,unknown,na,558-5,B6-Fomite,Unknown,558,umn,Jess,30.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+930,unknown,na,559-1,B6-Fomite,Unknown,559,umn,Jess,53.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+931,unknown,na,559-2,B6-Fomite,Unknown,559,umn,Jess,57,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+932,unknown,na,559-3,B6-Fomite,Unknown,559,umn,Jess,40.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+933,unknown,na,559-4,B6-Fomite,Unknown,559,umn,Jess,49.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+934,unknown,na,560-1,B6-Fomite,Unknown,560,umn,Jess,58.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+935,unknown,na,560-2,B6-Fomite,Unknown,560,umn,Jess,57,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+936,unknown,na,560-3,B6-Fomite,Unknown,560,umn,Jess,50.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+937,unknown,na,560-4,B6-Fomite,Unknown,560,umn,Jess,55.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+938,unknown,na,560-5,B6-Fomite,Unknown,560,umn,Jess,55.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+939,unknown,na,561-1,B6-Fomite,Unknown,561,umn,Jess,54.4,Pos,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+940,unknown,na,561-2,B6-Fomite,Unknown,561,umn,Jess,50.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+941,unknown,na,561-3,B6-Fomite,Unknown,561,umn,Jess,38,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+942,unknown,na,561-4,B6-Fomite,Unknown,561,umn,Jess,49.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+943,unknown,na,561-5,B6-Fomite,Unknown,561,umn,Jess,57.3,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+944,unknown,10/4/19,1246-6,B6-Fomite,Unknown,1246,umn,Jess,50.8,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+945,unknown,10/4/19,1246-7,B6-Fomite,Unknown,1246,umn,Jess,49.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+946,unknown,10/4/19,1246-8,B6-Fomite,Unknown,1246,umn,Jess,63,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+947,unknown,10/31/19,1289-1,B6-Fomite,Unknown,1289,umn,Jess,54.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Pos,Neg,Equiv,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+948,unknown,10/31/19,1289-2,B6-Fomite,Unknown,1289,umn,Jess,44,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+949,unknown,10/31/19,1289-3,B6-Fomite,Unknown,1289,umn,Jess,57.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+950,unknown,10/31/19,1289-4,B6-Fomite,Unknown,1289,umn,Jess,55.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+951,unknown,10/31/19,1289-5,B6-Fomite,Unknown,1289,umn,Jess,59.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Neg,Neg,Neg,na,Pos,Neg,Neg,Neg,Neg,Neg,na,na,na,Yes
+952,unknown,10/31/19,1289-6,B6-Fomite,Unknown,1289,umn,Jess,57.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+953,unknown,10/31/19,1289-7,B6-Fomite,Unknown,1289,umn,Jess,43.9,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+954,unknown,10/31/19,1289-8,B6-Fomite,Unknown,1289,umn,Jess,52.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Neg,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+955,unknown,10/31/19,1289-9,B6-Fomite,Unknown,1289,umn,Jess,60.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Equiv,Neg,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+956,unknown,10/31/19,1290-1,B6-Fomite,Unknown,1290,umn,Jess,50.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Pos,Pos,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+957,unknown,10/31/19,1290-2,B6-Fomite,Unknown,1290,umn,Jess,45.4,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Equiv,Equiv,Neg,na,Equiv,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+958,unknown,10/31/19,1290-3,B6-Fomite,Unknown,1290,umn,Jess,59.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Pos,Equiv,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+959,unknown,10/31/19,1290-4,B6-Fomite,Unknown,1290,umn,Jess,56.5,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Pos,Equiv,Neg,na,Pos,Pos,Neg,Neg,Neg,Neg,na,na,na,Yes
+960,unknown,10/31/19,1290-5,B6-Fomite,Unknown,1290,umn,Jess,57.6,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Pos,Pos,Neg,na,Pos,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+961,unknown,10/31/19,1290-6,B6-Fomite,Unknown,1290,umn,Jess,48.1,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Equiv,Equiv,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+962,unknown,10/31/19,1290-7,B6-Fomite,Unknown,1290,umn,Jess,42.7,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Pos,Pos,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+963,unknown,10/31/19,1290-8,B6-Fomite,Unknown,1290,umn,Jess,52.2,Neg,Neg,Neg,Pos,Neg,Neg,na,na,Neg,Pos,Neg,Neg,Pos,Pos,Neg,na,Equiv,Equiv,Neg,Neg,Neg,Neg,na,na,na,Yes
+,JF287,11/7/21,2161-1,Petstore-Cohoused,Unknown,2168,umn,Jess,26.7,Neg,Neg,Pos,Pos,Neg,na,Neg,Pos,Neg,Pos,Pos,Neg,na,na,na,Pos,Pos,na,Neg,Pos,Neg,Pos,Neg,Neg,P,No
+,JF287,11/7/21,2168-1,B6-Cohoused,Unknown,2168,umn,Jess,26.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,Pos,Neg,na,na,na,Neg,Neg,na,Neg,IN,Neg,Pos,Neg,Neg,P,No
+,JF287,11/7/21,2168-2,B6-Cohoused,Unknown,2168,umn,Jess,25.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,Pos,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,P,No
+,JF287,11/7/21,2168-3,B6-Cohoused,Unknown,2168,umn,Jess,25,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,Pos,Neg,na,na,na,Neg,Neg,na,Neg,Pos,Neg,Pos,Neg,Neg,P,No
+,JF287,11/7/21,2168-4,B6-Cohoused,Unknown,2168,umn,Jess,26.5,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,Pos,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,P,No
+,JF287,11/7/21,2168-5,B6-Cohoused,Unknown,2168,umn,Jess,23.7,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,Pos,Neg,na,na,na,Neg,Neg,na,Neg,Pos,Neg,Pos,Neg,Neg,P,No
+,JF287,11/7/21,2168-6,B6-Cohoused,Unknown,2168,umn,Jess,28.1,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,Pos,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,P,No
+,JF287,11/7/21,2168-7,B6-Cohoused,Unknown,2168,umn,Jess,38.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,Pos,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,P,No
+,JF287,11/7/21,2168-8,B6-Cohoused,Unknown,2168,umn,Jess,28.7,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,Pos,Neg,na,na,na,Neg,Neg,na,Neg,Neg,IN,Pos,Neg,Neg,P,No
+,JF287,11/7/21,2161-2,Petstore-Cohoused,Unknown,2169,umn,Jess,22.1,Neg,Neg,Pos,Pos,Neg,na,Neg,Pos,Neg,Pos,Pos,Neg,na,na,na,Pos,Pos,na,Neg,Pos,Neg,Pos,Neg,Neg,P,No
+,JF287,11/7/21,2169-1,B6-Cohoused,Unknown,2169,umn,Jess,24.3,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,Pos,Neg,na,na,na,Neg,Pos,na,Neg,Neg,Neg,Pos,Neg,Neg,P,No
+,JF287,11/7/21,2169-2,B6-Cohoused,Unknown,2169,umn,Jess,29.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,Pos,Neg,na,na,na,Neg,Pos,na,Neg,IN,Neg,Pos,Neg,Neg,P,No
+,JF287,11/7/21,2169-3,B6-Cohoused,Unknown,2169,umn,Jess,30.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,Pos,Neg,na,na,na,Neg,Pos,na,Neg,Neg,Neg,Pos,Neg,Neg,P,No
+,JF287,11/7/21,2169-4,B6-Cohoused,Unknown,2169,umn,Jess,27.3,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,Pos,Neg,na,na,na,Neg,Pos,na,Neg,Pos,Neg,Pos,Neg,Neg,P,No
+,JF287,11/7/21,2169-5,B6-Cohoused,Unknown,2169,umn,Jess,36.5,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,Pos,Neg,na,na,na,Neg,Pos,na,Neg,Neg,Neg,Pos,Neg,Neg,P,No
+,JF287,11/7/21,2169-6,B6-Cohoused,Unknown,2169,umn,Jess,28.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,Pos,Neg,na,na,na,Neg,Pos,na,Neg,Pos,Neg,Pos,Neg,Neg,P,No
+,JF287,11/7/21,2169-7,B6-Cohoused,Unknown,2169,umn,Jess,25.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,Pos,Neg,na,na,na,IN,Pos,na,Neg,Neg,Neg,Pos,Neg,Neg,P,No
+,JF287,11/7/21,2169-8,B6-Cohoused,Unknown,2169,umn,Jess,27.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,Pos,Neg,na,na,na,Pos,Pos,na,Neg,Pos,Neg,Pos,Neg,Neg,P,No
+964,AG22,12/9/22,2680-1,B6-Cohoused,Roseville-Petco,2680,umn,Cera,59.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Pos,Neg,Neg,Neg,Neg,N,no
+965,AG22,12/9/22,2680-2,B6-Cohoused,Roseville-Petco,2680,umn,Cera,50.3,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Pos,Neg,Neg,Neg,Neg,N,no
+966,AG22,12/9/22,2680-3,B6-Cohoused,Roseville-Petco,2680,umn,Cera,44.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Pos,Neg,Neg,Neg,Neg,N,no
+967,AG22,12/9/22,2680-4,B6-Cohoused,Roseville-Petco,2680,umn,Cera,39.5,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Equiv,Neg,na,Neg,Pos,Neg,Neg,Neg,Neg,N,no
+968,AG22,12/9/22,2680-5,B6-Cohoused,Roseville-Petco,2680,umn,Cera,52.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Pos,Neg,Neg,Neg,Neg,N,no
+969,AG22,12/9/22,2680-6,B6-Cohoused,Roseville-Petco,2680,umn,Cera,49.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Pos,Neg,Neg,Neg,Neg,N,no
+970,AG22,12/9/22,2680-7,B6-Cohoused,Roseville-Petco,2680,umn,Cera,59.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Pos,Neg,Neg,Neg,Neg,N,no
+971,AG20,12/9/22,2681-1,B6-Cohoused,Roseville-Petco,2681,umn,Cera,51,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,no
+972,AG20,12/9/22,2681-2,B6-Cohoused,Roseville-Petco,2681,umn,Cera,50.7,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Pos,Neg,Neg,Neg,Neg,N,no
+973,AG20,12/9/22,2681-3,B6-Cohoused,Roseville-Petco,2681,umn,Cera,57.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,no
+974,AG20,12/9/22,2681-4,B6-Cohoused,Roseville-Petco,2681,umn,Cera,41.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,no
+975,AG20,12/9/22,2681-5,B6-Cohoused,Roseville-Petco,2681,umn,Cera,55.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,no
+976,AG20,12/9/22,2681-6,B6-Cohoused,Roseville-Petco,2681,umn,Cera,47.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,no
+977,AG20,12/9/22,2681-7,B6-Cohoused,Roseville-Petco,2681,umn,Cera,59.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Equiv,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,no
+978,AG22,12/9/22,2682-1,B6-Cohoused,Roseville-Petco,2682,umn,Cera,51.7,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,no
+979,AG22,12/9/22,2682-2,B6-Cohoused,Roseville-Petco,2682,umn,Cera,36.5,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Pos,na,na,na,Neg,Equiv,na,Neg,Neg,Neg,Neg,Neg,Neg,N,no
+980,AG22,12/9/22,2682-3,B6-Cohoused,Roseville-Petco,2682,umn,Cera,30.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,no
+981,AG20,12/9/22,2682-4,B6-Cohoused,Roseville-Petco,2682,umn,Cera,43.3,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,no
+982,AG22,12/9/22,2682-5,B6-Cohoused,Roseville-Petco,2682,umn,Cera,43.5,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,no
+983,AG20,12/9/22,2682-6,B6-Cohoused,Roseville-Petco,2682,umn,Cera,49.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,no
+984,AG20,12/9/22,2682-7,B6-Cohoused,Roseville-Petco,2682,umn,Cera,46.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,no
+985,AG20,12/9/22,2682-8,B6-Cohoused,Roseville-Petco,2682,umn,Cera,51.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,no
+986,AG22,12/9/22,2675-1,Petstore-Cohoused,Roseville-Petco,2680,umn,Cera,25,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Pos,na,na,na,Pos,Neg,na,Neg,Pos,Neg,Neg,Neg,Neg,N,no
+987,AG20,12/9/22,2675-2,Petstore-Cohoused,Roseville-Petco,2681,umn,Cera,64.3,Neg,Neg,Pos,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Pos,na,na,na,Pos,Pos,na,Equiv,Neg,Neg,Pos,Neg,Neg,N,no
+988,AG20,12/9/22,2675-3,Petstore-Cohoused,Roseville-Petco,2682,umn,Cera,26.6,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,N,no
+,AJ41,3/24/23,2804-1,Petstore_cohoused,Roseville-Petco,2807,umn,Stan,22.2,Neg,Neg,Pos,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Pos,Pos,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,AJ41,3/24/23,2804-2,Petstore_cohoused,Roseville-Petco,2808,umn,Stan,13.7,Neg,Neg,Pos,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Pos,Pos,na,Neg,Pos,Neg,Pos,Neg,Neg,N,
+,n/a,3/24/23,2804-3,Petstore_cohoused,Roseville-Petco,2809,umn,Stan,20.8,Neg,Neg,Pos,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Pos,Pos,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,AJ41,3/24/23,2807-1,B6-Cohoused,Roseville-Petco,2807,umn,Stan,26.6,Neg,Neg,Neg,Pos,Neg,na,Neg,Equiv,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,AJ41,3/24/23,2807-2,B6-Cohoused,Roseville-Petco,2807,umn,Stan,26.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,AJ41,3/24/23,2807-3,B6-Cohoused,Roseville-Petco,2807,umn,Stan,33,Neg,Neg,Neg,Pos,Neg,na,Neg,Equiv,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,AJ41,3/24/23,2807-4,B6-Cohoused,Roseville-Petco,2807,umn,Stan,38.1,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,AJ41,3/24/23,2807-5,B6-Cohoused,Roseville-Petco,2807,umn,Stan,30.1,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,AJ41,3/24/23,2807-6,B6-Cohoused,Roseville-Petco,2807,umn,Stan,37.7,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,AJ41,3/24/23,2807-7,B6-Cohoused,Roseville-Petco,2807,umn,Stan,37.1,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,AJ41,3/24/23,2807-8,B6-Cohoused,Roseville-Petco,2807,umn,Stan,32.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,AJ41,3/24/23,2808-1,B6-Cohoused,Roseville-Petco,2808,umn,Stan,39.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Pos,Neg,Pos,Neg,Neg,N,
+,AJ41,3/24/23,2808-2,B6-Cohoused,Roseville-Petco,2808,umn,Stan,40,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Pos,Pos,na,Neg,Pos,Neg,Pos,Neg,Neg,N,
+,AJ41,3/24/23,2808-3,B6-Cohoused,Roseville-Petco,2808,umn,Stan,38.1,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Pos,Pos,na,Neg,Pos,Neg,Pos,Neg,Neg,N,
+,AJ41,3/24/23,2808-4,B6-Cohoused,Roseville-Petco,2808,umn,Stan,42.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Pos,Pos,na,Neg,Equiv,Neg,Pos,Neg,Neg,N,
+,AJ41,3/24/23,2808-5,B6-Cohoused,Roseville-Petco,2808,umn,Stan,52.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Equiv,Pos,na,Neg,Pos,Neg,Pos,Neg,Neg,N,
+,AJ41,3/24/23,2808-6,B6-Cohoused,Roseville-Petco,2808,umn,Stan,35.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Equiv,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Pos,Neg,Pos,Neg,Neg,N,
+,AJ41,3/24/23,2808-7,B6-Cohoused,Roseville-Petco,2808,umn,Stan,40.1,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Pos,Pos,na,Neg,Pos,Neg,Pos,Neg,Neg,N,
+,AJ41,3/24/23,2808-8,B6-Cohoused,Roseville-Petco,2808,umn,Stan,47.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Pos,Pos,na,Neg,Pos,Neg,Pos,Neg,Neg,N,
+,n/a,3/24/23,2809-1,B6-Cohoused,Roseville-Petco,2809,umn,Stan,38,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,n/a,3/24/23,2809-2,B6-Cohoused,Roseville-Petco,2809,umn,Stan,38.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,7/7/23,2921-1,B6-Cohoused,Roseville-Petco,2921,umn,Cera,10.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Neg,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,7/7/23,2921-2,B6-Cohoused,Roseville-Petco,2921,umn,Cera,35.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Neg,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,7/7/23,2922-1,B6-Cohoused,Roseville-Petco,2922,umn,Cera,19.6,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Neg,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,7/7/23,2922-2,B6-Cohoused,Roseville-Petco,2922,umn,Cera,31.5,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,7/7/23,2922-3,B6-Cohoused,Roseville-Petco,2922,umn,Cera,40.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,7/7/23,2922-4,B6-Cohoused,Roseville-Petco,2922,umn,Cera,41.6,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,7/7/23,2922-5,B6-Cohoused,Roseville-Petco,2922,umn,Cera,47.3,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,7/7/23,2922-6,B6-Cohoused,Roseville-Petco,2922,umn,Cera,43.7,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,7/7/23,2922-7,B6-Cohoused,Roseville-Petco,2922,umn,Cera,42.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,7/7/23,2922-8,B6-Cohoused,Roseville-Petco,2922,umn,Cera,44.7,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,7/7/23,2917-2,Petstore-Cohoused,Roseville-Petco,2921,umn,Cera,19.2,Pos,Pos,Neg,Neg,Neg,na,Neg,Neg,Neg,Neg,na,Pos,na,na,na,Pos,Pos,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,7/7/23,2917-3,Petstore-Cohoused,Roseville-Petco,2922,umn,Cera,26.5,Pos,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Equiv,na,Pos,na,na,na,Pos,Pos,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,unknown,9/8/23,3020-1,B6-Cohoused,Roseville-Petco,3020,umn,Cera,47.5,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,9/8/23,3020-2,B6-Cohoused,Roseville-Petco,3020,umn,Cera,56.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,9/8/23,3020-3,B6-Cohoused,Roseville-Petco,3020,umn,Cera,51.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Equiv,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,9/8/23,3020-4,B6-Cohoused,Roseville-Petco,3020,umn,Cera,60.5,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,9/8/23,3020-5,B6-Cohoused,Roseville-Petco,3020,umn,Cera,43.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,9/8/23,3020-6,B6-Cohoused,Roseville-Petco,3020,umn,Cera,54.1,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,9/8/23,3020-7,B6-Cohoused,Roseville-Petco,3020,umn,Cera,51.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,9/8/23,3020-8,B6-Cohoused,Roseville-Petco,3020,umn,Cera,51.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,9/8/23,3021-1,B6-Cohoused,Roseville-Petco,3021,umn,Cera,57.1,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,9/8/23,3021-2,B6-Cohoused,Roseville-Petco,3021,umn,Cera,56.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,9/8/23,3021-3,B6-Cohoused,Roseville-Petco,3021,umn,Cera,81.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,9/8/23,3021-4,B6-Cohoused,Roseville-Petco,3021,umn,Cera,53.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,9/8/23,3021-5,B6-Cohoused,Roseville-Petco,3021,umn,Cera,44,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,9/8/23,3021-6,B6-Cohoused,Roseville-Petco,3021,umn,Cera,41.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,9/8/23,3021-7,B6-Cohoused,Roseville-Petco,3021,umn,Cera,55.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,9/8/23,3021-8,B6-Cohoused,Roseville-Petco,3021,umn,Cera,53.1,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,9/8/23,3022-1,B6-Cohoused,Roseville-Petco,3022,umm,Cera,43.1,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,unknown,9/8/23,3022-2,B6-Cohoused,Roseville-Petco,3021,umn,Cera,44.6,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,unknown,9/8/23,3022-3,B6-Cohoused,Roseville-Petco,3021,umn,Cera,46.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,unknown,9/8/23,3022-4,B6-Cohoused,Roseville-Petco,3021,umn,Cera,46.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Equiv,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,unknown,9/8/23,3022-5,B6-Cohoused,Roseville-Petco,3021,umn,Cera,66.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,unknown,9/8/23,3022-6,B6-Cohoused,Roseville-Petco,3021,umn,Cera,47.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,unknown,9/8/23,3022-7,B6-Cohoused,Roseville-Petco,3021,umn,Cera,48.7,Neg,Neg,Neg,Pos,Neg,na,Neg,Equiv,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,unknown,9/8/23,3022-8,B6-Cohoused,Roseville-Petco,3021,umn,Cera,52.1,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,unknown,9/8/23,3015-1,Petstore-Cohoused,Roseville-Petco,3020,umn,Cera,51.9,Neg,Neg,Pos,Pos,Neg,na,Neg,Equiv,Neg,Pos,na,Neg,na,na,na,Pos,Pos,na,Neg,Pos,Neg,Neg,Neg,Neg,N,
+,unknown,9/8/23,3015-2,Petstore-Cohoused,Roseville-Petco,3021,umn,Cera,24,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Pos,Neg,Neg,Neg,Neg,N,
+,unknown,9/8/23,3015-3,Petstore-Cohoused,Roseville-Petco,3022,umn,Cera,32.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Equiv,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Pos,Neg,Pos,Neg,Neg,N,
+,unknown,12/1/23,3148-1,B6-Cohoused,Roseville-Petco,3148,umn,Cera,65.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3148-2,B6-Cohoused,Roseville-Petco,3148,umn,Cera,52.1,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3148-3,B6-Cohoused,Roseville-Petco,3148,umn,Cera,58.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Neg,Neg,na,Neg,Pos,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3148-4,B6-Cohoused,Roseville-Petco,3148,umn,Cera,65.3,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3148-5,B6-Cohoused,Roseville-Petco,3148,umn,Cera,52.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3148-6,B6-Cohoused,Roseville-Petco,3148,umn,Cera,55.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3148-7,B6-Cohoused,Roseville-Petco,3148,umn,Cera,58.1,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3148-8,B6-Cohoused,Roseville-Petco,3148,umn,Cera,55.6,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,na,na,na,Neg,Neg,na,Neg,Pos,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3149-1,B6-Cohoused,Roseville-Petco,3149,umn,Cera,59.5,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3149-2,B6-Cohoused,Roseville-Petco,3149,umn,Cera,66.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3149-3,B6-Cohoused,Roseville-Petco,3149,umn,Cera,51.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Pos,Neg,na,Neg,Pos,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3149-4,B6-Cohoused,Roseville-Petco,3149,umn,Cera,54,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3149-5,B6-Cohoused,Roseville-Petco,3149,umn,Cera,66.6,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3149-6,B6-Cohoused,Roseville-Petco,3149,umn,Cera,50.6,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3150-1,B6-Cohoused,Roseville-Petco,3150,umn,Cera,53.3,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3150-2,B6-Cohoused,Roseville-Petco,3150,umn,Cera,75.6,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3150-3,B6-Cohoused,Roseville-Petco,3150,umm,Cera,56.7,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3150-4,B6-Cohoused,Roseville-Petco,3150,umn,Cera,63.7,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3150-5,B6-Cohoused,Roseville-Petco,3150,umn,Cera,71.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3150-6,B6-Cohoused,Roseville-Petco,3150,umn,Cera,70.6,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3150-7,B6-Cohoused,Roseville-Petco,3150,umn,Cera,64.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3151-1,B6-Cohoused,Roseville-Petco,3151,umn,Cera,55.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3151-2,B6-Cohoused,Roseville-Petco,3151,umn,Cera,65,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3151-3,B6-Cohoused,Roseville-Petco,3151,umn,Cera,71.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3151-4,B6-Cohoused,Roseville-Petco,3151,umn,Cera,62.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3151-5,B6-Cohoused,Roseville-Petco,3151,umn,Cera,53.7,Neg,Neg,Neg,Pos,Neg,na,Neg,Equiv,Neg,Pos,Neg,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3151-6,B6-Cohoused,Roseville-Petco,3151,umn,Cera,57.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3151-7,B6-Cohoused,Roseville-Petco,3151,umn,Cera,68.5,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,na,na,na,Equiv,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3151-8,B6-Cohoused,Roseville-Petco,3151,umn,Cera,65.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3152-1,B6-Cohoused,Roseville-Petco,3152,umn,Cera,62.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Neg,Pos,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3152-2,B6-Cohoused,Roseville-Petco,3152,umm,Cera,67.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Neg,Pos,na,Neg,Pos,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3152-3,B6-Cohoused,Roseville-Petco,3152,umn,Cera,73.1,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Neg,Pos,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3152-4,B6-Cohoused,Roseville-Petco,3152,umn,Cera,61.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Neg,Pos,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3152-5,B6-Cohoused,Roseville-Petco,3152,umn,Cera,60,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Neg,Pos,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3152-6,B6-Cohoused,Roseville-Petco,3152,umn,Cera,69.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Equiv,Neg,Pos,Neg,Pos,na,na,na,Neg,Pos,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3152-7,B6-Cohoused,Roseville-Petco,3152,umn,Cera,63.5,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Equiv,Neg,Pos,na,na,na,Neg,Pos,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3153-1,B6-Cohoused,Roseville-Petco,3153,umn,Cera,63.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3153-2,B6-Cohoused,Roseville-Petco,3153,umn,Cera,55.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3153-3,B6-Cohoused,Roseville-Petco,3153,umn,Cera,52.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3153-4,B6-Cohoused,Roseville-Petco,3153,umn,Cera,81.7,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Equiv,Neg,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3153-5,B6-Cohoused,Roseville-Petco,3153,umn,Cera,70,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3153-6,B6-Cohoused,Roseville-Petco,3153,umn,Cera,68.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3153-7,B6-Cohoused,Roseville-Petco,3153,umm,Cera,55.9,Neg,Neg,Pos,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Equiv,Neg,Neg,Neg,N,
+,unknown,12/1/23,3153-8,B6-Cohoused,Roseville-Petco,3153,umn,Cera,68.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3153-9,B6-Cohoused,Roseville-Petco,3153,umn,Cera,57.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/1/23,3135-7,Petstore-Cohoused,Roseville-Petco,3148,umn,Cera,26.8,Pos,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Pos,Pos,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,unknown,12/1/23,3135-8,Petstore-Cohoused,Roseville-Petco,3149,umn,Cera,34,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Pos,Pos,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,unknown,12/1/23,3135-9,Petstore-Cohoused,Roseville-Petco,3150,umn,Cera,27.6,Neg,Neg,Neg,Pos,Neg,na,Neg,Equiv,Neg,Equiv,Neg,Pos,na,na,na,Pos,Pos,na,Neg,Pos,Neg,Equiv,Neg,Neg,N,
+,unknown,12/1/23,3135-10,Petstore-Cohoused,Roseville-Petco,3151,umn,Cera,33.1,Neg,Neg,Equiv,Pos,Neg,na,Neg,Pos,Neg,Pos,Neg,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,unknown,12/1/23,3135-11,Petstore-Cohoused,Roseville-Petco,3152,umn,Cera,43.5,Neg,Neg,Pos,Pos,Neg,na,Neg,Pos,Neg,Pos,Neg,Pos,na,na,na,Pos,Pos,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,unknown,12/1/23,3135-12,Petstore-Cohoused,Roseville-Petco,3153,umn,Cera,30.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,FS28,10/25/24,3461-1,B6-Cohoused,Roseville-Petco,3461,umn,Frances,14.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS28,10/25/24,3461-2,B6-Cohoused,Roseville-Petco,3461,umn,Frances,12.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS28,10/25/24,3461-3,B6-Cohoused,Roseville-Petco,3461,umn,Frances,28.7,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS28,10/25/24,3461-4,B6-Cohoused,Roseville-Petco,3461,umn,Frances,30.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Equiv,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS28,10/25/24,3461-5,B6-Cohoused,Roseville-Petco,3461,umn,Frances,47.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS28,10/25/24,3461-6,B6-Cohoused,Roseville-Petco,3461,umn,Frances,33.3,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS28,10/25/24,3461-7,B6-Cohoused,Roseville-Petco,3461,umn,Frances,36.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS28,10/25/24,3461-8,B6-Cohoused,Roseville-Petco,3461,umn,Frances,44.5,Neg,Neg,Neg,Pos,Neg,na,Neg,Equiv,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,M15,10/25/24,3462-1,B6-Cohoused,Roseville-Petco,3462,umn,Cera,30.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,M15,10/25/24,3462-2,B6-Cohoused,Roseville-Petco,3462,umn,Cera,31.1,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,M15,10/25/24,3462-3,B6-Cohoused,Roseville-Petco,3462,umn,Cera,32.1,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,N,
+,M15,10/25/24,3462-4,B6-Cohoused,Roseville-Petco,3462,umn,Cera,41.1,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,M15,10/25/24,3462-5,B6-Cohoused,Roseville-Petco,3462,umn,Cera,35.3,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,M15,10/25/24,3462-6,B6-Cohoused,Roseville-Petco,3462,umn,Cera,47,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,M15,10/25/24,3462-7,B6-Cohoused,Roseville-Petco,3462,umn,Cera,34.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,M15,10/25/24,3462-8,B6-Cohoused,Roseville-Petco,3462,umn,Cera,40,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS28,10/25/24,3460-1,Petstore-Cohoused,Roseville-Petco,3461,umn,Frances,41,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Pos,na,na,na,Pos,Pos,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,M15,10/25/24,3460-2,Petstore-Cohoused,Roseville-Petco,3462,umn,Cera,41.1,Equiv,Neg,Equiv,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,FS29,1/31/25,3595-5,Petstore-Cohoused,Roseville-Petco,3604,umn,Frances,20.9,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Equiv,na,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,FS29,1/31/25,3604-1,B6-Cohoused,Roseville-Petco,3604,umn,Frances,39.8,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS29,1/31/25,3604-2,B6-Cohoused,Roseville-Petco,3604,umn,Frances,37.1,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Equiv,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS29,1/31/25,3604-3,B6-Cohoused,Roseville-Petco,3604,umn,Frances,42.2,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS29,1/31/25,3604-4,B6-Cohoused,Roseville-Petco,3604,umn,Frances,40.6,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS29,1/31/25,3604-5,B6-Cohoused,Roseville-Petco,3604,umn,Frances,40.9,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS29,1/31/25,3604-6,B6-Cohoused,Roseville-Petco,3604,umn,Frances,41.9,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Equiv,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS29,1/31/25,3604-7,B6-Cohoused,Roseville-Petco,3604,umn,Frances,36.4,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS29,1/31/25,3604-8,B6-Cohoused,Roseville-Petco,3604,umn,Frances,40.5,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Equiv,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS29,1/31/25,3595-6,Petstore-Cohoused,Roseville-Petco,3605,umn,Frances,13.7,Neg,Neg,Neg,Pos,Neg,na,Neg,Equiv,Neg,Pos,na,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,FS29,1/31/25,3605-1,B6-Cohoused,Roseville-Petco,3605,umn,Frances,36.3,Neg,Neg,Pos,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Pos,Neg,Neg,Neg,N,
+,FS29,1/31/25,3605-2,B6-Cohoused,Roseville-Petco,3605,umn,Frances,51.5,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS29,1/31/25,3605-3,B6-Cohoused,Roseville-Petco,3605,umn,Frances,48.5,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Pos,Equiv,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS29,1/31/25,3605-4,B6-Cohoused,Roseville-Petco,3605,umn,Frances,50.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS29,1/31/25,3605-5,B6-Cohoused,Roseville-Petco,3605,umn,Frances,45.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Equiv,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS29,1/31/25,3605-6,B6-Cohoused,Roseville-Petco,3605,umn,Frances,48.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS29,1/31/25,3605-7,B6-Cohoused,Roseville-Petco,3605,umn,Frances,46.8,Neg,Neg,Equiv,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,FS29,1/31/25,3605-8,B6-Cohoused,Roseville-Petco,3605,umn,Frances,49.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3528-1,Petstore-Cohoused,Roseville-Petco,3535,umn,Bea,11.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Equiv,na,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,unknown,12/7/24,3535-1,B6-Cohoused,Roseville-Petco,3535,umn,Bea,22.5,Neg,Neg,Neg,Pos,Neg,na,Neg,Equiv,Neg,Pos,na,Neg,na,na,na,Equiv,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3535-2,B6-Cohoused,Roseville-Petco,3535,umn,Bea,27.5,Neg,Neg,Neg,Pos,Neg,na,Neg,Equiv,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3535-3,B6-Cohoused,Roseville-Petco,3535,umn,Bea,21.5,Neg,Neg,Neg,Pos,Neg,na,Neg,Equiv,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3535-4,B6-Cohoused,Roseville-Petco,3535,umn,Bea,28.1,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3535-5,B6-Cohoused,Roseville-Petco,3535,umn,Bea,33.5,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3535-6,B6-Cohoused,Roseville-Petco,3535,umn,Bea,31.8,Neg,Neg,Neg,Pos,Neg,na,Neg,Equiv,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3535-7,B6-Cohoused,Roseville-Petco,3535,umn,Bea,32.1,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3535-8,B6-Cohoused,Roseville-Petco,3535,umn,Bea,25.6,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3528-2,Petstore-Cohoused,Roseville-Petco,3536,umn,Bea,13.2,Neg,Neg,Neg,Neg,Neg,na,Neg,Neg,Neg,Equiv,na,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,unknown,12/7/24,3536-1,B6-Cohoused,Roseville-Petco,3536,umn,Bea,28.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Equiv,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3536-2,B6-Cohoused,Roseville-Petco,3536,umn,Bea,34.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3536-3,B6-Cohoused,Roseville-Petco,3536,umn,Bea,32.6,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3536-4,B6-Cohoused,Roseville-Petco,3536,umn,Bea,35.1,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3536-5,B6-Cohoused,Roseville-Petco,3536,umn,Bea,27.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3536-6,B6-Cohoused,Roseville-Petco,3536,umn,Bea,22.3,Neg,Neg,Neg,Pos,Neg,na,Neg,Pos,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3536-7,B6-Cohoused,Roseville-Petco,3536,umn,Bea,25.7,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3536-8,B6-Cohoused,Roseville-Petco,3536,umn,Bea,28,Neg,Neg,Neg,Pos,Neg,na,Neg,Equiv,Neg,Pos,na,Pos,na,na,na,Neg,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3528-3,Petstore-Cohoused,Roseville-Petco,3537,umn,Bea,18.6,Neg,Neg,Neg,Equiv,Neg,na,Neg,Neg,Neg,Equiv,na,Pos,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Pos,Neg,Neg,N,
+,unknown,12/7/24,3537-1,B6-Cohoused,Roseville-Petco,3537,umn,Bea,29.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Equiv,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3537-2,B6-Cohoused,Roseville-Petco,3537,umn,Bea,17.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3537-3,B6-Cohoused,Roseville-Petco,3537,umn,Bea,31.7,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3537-4,B6-Cohoused,Roseville-Petco,3537,umn,Bea,34.2,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3537-5,B6-Cohoused,Roseville-Petco,3537,umn,Bea,29.5,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3537-6,B6-Cohoused,Roseville-Petco,3537,umn,Bea,27.9,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Equiv,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3537-7,B6-Cohoused,Roseville-Petco,3537,umn,Bea,35.4,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Equiv,Neg,Neg,Neg,Neg,N,
+,unknown,12/7/24,3537-8,B6-Cohoused,Roseville-Petco,3537,umn,Bea,27.5,Neg,Neg,Neg,Pos,Neg,na,Neg,Neg,Neg,Pos,na,Neg,na,na,na,Pos,Neg,na,Neg,Neg,Neg,Neg,Neg,Neg,N,
